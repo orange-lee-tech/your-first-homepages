@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "sourceLanguage": "zh",
+  "languages": [
+    "zh",
+    "chinese-traditional",
+    "en"
+  ],
+  "sections": [
+    "home",
+    "about",
+    "interests",
+    "publications",
+    "experience",
+    "practice",
+    "awards"
+  ],
+  "galleries": {
+    "show": {
+      "configKey": "show-images",
+      "directory": "static/assets/show",
+      "files": [
+        "field-study.svg"
+      ]
+    },
+    "person": {
+      "configKey": "person-images",
+      "directory": "static/assets/person",
+      "files": [
+        "workspace.svg"
+      ]
+    },
+    "design": {
+      "configKey": "design-images",
+      "directory": "static/assets/平面设计",
+      "files": [
+        "project-board.svg"
+      ]
+    }
+  },
+  "posts": {
+    "zh": [
+      {
+        "title": "从空白到第一张观测图",
+        "date": "2026-10-12",
+        "file": "2026-10-12-field-note.md"
+      }
+    ],
+    "chinese-traditional": [
+      {
+        "title": "從空白到第一張觀測圖",
+        "date": "2026-10-12",
+        "file": "2026-10-12-field-note.md"
+      }
+    ],
+    "en": [
+      {
+        "title": "From a blank page to a chart",
+        "date": "2026-10-12",
+        "file": "2026-10-12-field-note.md"
+      }
+    ]
+  }
+}

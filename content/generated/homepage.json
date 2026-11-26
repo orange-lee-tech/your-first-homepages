@@ -1,0 +1,407 @@
+{
+  "version": 2,
+  "updated": "2026-10-12",
+  "chrome": {
+    "brand": {
+      "zh": "旷野档案馆",
+      "chinese-traditional": "曠野檔案館",
+      "en": "Field Archive"
+    },
+    "sections": {
+      "profile": {
+        "zh": "身份控制台",
+        "chinese-traditional": "身分控制台",
+        "en": "Profile"
+      },
+      "timeline": {
+        "zh": "能力时间线",
+        "chinese-traditional": "能力時間線",
+        "en": "Timeline"
+      },
+      "archive": {
+        "zh": "资产门户",
+        "chinese-traditional": "資產入口",
+        "en": "Archive"
+      }
+    }
+  },
+  "profile": {
+    "name": "Lin Yu",
+    "chineseName": "林屿",
+    "role": {
+      "zh": "工程实践者 · 现场记录者",
+      "chinese-traditional": "工程實踐者 · 現場記錄者",
+      "en": "Engineer and field recorder"
+    },
+    "thesis": {
+      "zh": "把身边的问题做成可测试、可分享的小项目。",
+      "chinese-traditional": "把身邊的問題做成可測試、可分享的小專案。",
+      "en": "Turn everyday questions into testable projects."
+    },
+    "status": {
+      "zh": "虚构示例人物，记录原型和学习过程。",
+      "chinese-traditional": "虛構示例人物，記錄原型和學習過程。",
+      "en": "A fictional example for this template."
+    },
+    "phase": {
+      "zh": "正在完善观测工具",
+      "chinese-traditional": "正在完善觀測工具",
+      "en": "Improving observation tools"
+    },
+    "focus": {
+      "zh": "环境观测、数据可视化和协作",
+      "chinese-traditional": "環境觀測、資料視覺化和協作",
+      "en": "Field observation, data visualization, and teamwork"
+    },
+    "build": "PROFILE BUILD 2026.10",
+    "ports": [
+      {
+        "id": "email",
+        "label": "Email",
+        "url": "mailto:hello@example.com"
+      },
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://example.com/portfolio"
+      }
+    ]
+  },
+  "scale": [
+    {
+      "level": 1,
+      "label": {
+        "zh": "接触了解",
+        "chinese-traditional": "接觸了解",
+        "en": "Initial understanding"
+      }
+    },
+    {
+      "level": 2,
+      "label": {
+        "zh": "系统学习",
+        "chinese-traditional": "系統學習",
+        "en": "Structured learning"
+      }
+    },
+    {
+      "level": 3,
+      "label": {
+        "zh": "独立实践",
+        "chinese-traditional": "獨立實踐",
+        "en": "Independent practice"
+      }
+    },
+    {
+      "level": 4,
+      "label": {
+        "zh": "完整成果",
+        "chinese-traditional": "完整成果",
+        "en": "Complete outcome"
+      }
+    },
+    {
+      "level": 5,
+      "label": {
+        "zh": "生产运用",
+        "chinese-traditional": "生產運用",
+        "en": "Production use"
+      }
+    }
+  ],
+  "radar": {
+    "defaultYear": 2026,
+    "currentYear": 2026,
+    "years": [
+      {
+        "year": 2025,
+        "primary": "engineering",
+        "snapshot": {
+          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+          "en": "Recorded water levels after rainfall and compared readings in a chart."
+        },
+        "capabilities": [
+          {
+            "id": "engineering",
+            "name": {
+              "zh": "工程实践",
+              "chinese-traditional": "工程實踐",
+              "en": "Engineering"
+            },
+            "level": 2
+          },
+          {
+            "id": "research",
+            "name": {
+              "zh": "观察与研究",
+              "chinese-traditional": "觀察與研究",
+              "en": "Field research"
+            },
+            "level": 3
+          },
+          {
+            "id": "collaboration",
+            "name": {
+              "zh": "协作交付",
+              "chinese-traditional": "協作交付",
+              "en": "Collaboration"
+            },
+            "level": 4
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "primary": "engineering",
+        "snapshot": {
+          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+          "en": "Recorded water levels after rainfall and compared readings in a chart."
+        },
+        "capabilities": [
+          {
+            "id": "engineering",
+            "name": {
+              "zh": "工程实践",
+              "chinese-traditional": "工程實踐",
+              "en": "Engineering"
+            },
+            "level": 3
+          },
+          {
+            "id": "research",
+            "name": {
+              "zh": "观察与研究",
+              "chinese-traditional": "觀察與研究",
+              "en": "Field research"
+            },
+            "level": 4
+          },
+          {
+            "id": "collaboration",
+            "name": {
+              "zh": "协作交付",
+              "chinese-traditional": "協作交付",
+              "en": "Collaboration"
+            },
+            "level": 2
+          }
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "heading": {
+      "zh": "实践时间线",
+      "chinese-traditional": "實踐時間線",
+      "en": "Practice timeline"
+    },
+    "description": {
+      "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+      "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+      "en": "Recorded water levels after rainfall and compared readings in a chart."
+    },
+    "events": [
+      {
+        "id": "rain-garden-monitor",
+        "year": 2026,
+        "date": "2026-10",
+        "type": "milestone",
+        "title": {
+          "zh": "雨水花园观测仪",
+          "chinese-traditional": "雨水花園觀測儀",
+          "en": "Rain garden monitor"
+        },
+        "summary": {
+          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+          "en": "Recorded water levels after rainfall and compared readings in a chart."
+        },
+        "capabilityIds": [
+          "engineering"
+        ],
+        "target": "projects.html#record-rain-garden-monitor"
+      },
+      {
+        "id": "field-note-study",
+        "year": 2025,
+        "date": "2025-05",
+        "type": "progress",
+        "title": {
+          "zh": "雨后土壤观察",
+          "chinese-traditional": "雨後土壤觀察",
+          "en": "Soil after rainfall"
+        },
+        "summary": {
+          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+          "en": "Recorded water levels after rainfall and compared readings in a chart."
+        },
+        "capabilityIds": [
+          "research"
+        ],
+        "target": "learning.html#research"
+      }
+    ]
+  },
+  "portals": [
+    {
+      "id": "collaboration",
+      "title": {
+        "zh": "项目档案",
+        "chinese-traditional": "專案檔案",
+        "en": "Projects"
+      },
+      "description": {
+        "zh": "查看示例内容与记录。",
+        "chinese-traditional": "查看示例內容與紀錄。",
+        "en": "Explore the sample content."
+      },
+      "count": {
+        "zh": "进入档案",
+        "chinese-traditional": "進入檔案",
+        "en": "Explore"
+      },
+      "updated": "2026-10",
+      "target": "projects.html#project-assets",
+      "visual": "network",
+      "terms": [
+        {
+          "text": "项目档案",
+          "chinese-traditional": "專案檔案",
+          "en": "Projects",
+          "x": 48,
+          "y": 44,
+          "size": "core"
+        },
+        {
+          "text": "档案",
+          "chinese-traditional": "檔案",
+          "en": "Archive",
+          "x": 23,
+          "y": 28,
+          "size": "main"
+        }
+      ]
+    },
+    {
+      "id": "interests",
+      "title": {
+        "zh": "学习与研究",
+        "chinese-traditional": "學習與研究",
+        "en": "Learning"
+      },
+      "description": {
+        "zh": "查看示例内容与记录。",
+        "chinese-traditional": "查看示例內容與紀錄。",
+        "en": "Explore the sample content."
+      },
+      "count": {
+        "zh": "进入档案",
+        "chinese-traditional": "進入檔案",
+        "en": "Explore"
+      },
+      "updated": "2026-10",
+      "target": "learning.html#research",
+      "visual": "orbit",
+      "terms": [
+        {
+          "text": "学习与研究",
+          "chinese-traditional": "學習與研究",
+          "en": "Learning",
+          "x": 48,
+          "y": 44,
+          "size": "core"
+        },
+        {
+          "text": "档案",
+          "chinese-traditional": "檔案",
+          "en": "Archive",
+          "x": 23,
+          "y": 28,
+          "size": "main"
+        }
+      ]
+    },
+    {
+      "id": "capabilities",
+      "title": {
+        "zh": "能力与证据",
+        "chinese-traditional": "能力與證據",
+        "en": "Capabilities"
+      },
+      "description": {
+        "zh": "查看示例内容与记录。",
+        "chinese-traditional": "查看示例內容與紀錄。",
+        "en": "Explore the sample content."
+      },
+      "count": {
+        "zh": "进入档案",
+        "chinese-traditional": "進入檔案",
+        "en": "Explore"
+      },
+      "updated": "2026-10",
+      "target": "capabilities.html",
+      "visual": "network",
+      "terms": [
+        {
+          "text": "能力与证据",
+          "chinese-traditional": "能力與證據",
+          "en": "Capabilities",
+          "x": 48,
+          "y": 44,
+          "size": "core"
+        },
+        {
+          "text": "档案",
+          "chinese-traditional": "檔案",
+          "en": "Archive",
+          "x": 23,
+          "y": 28,
+          "size": "main"
+        }
+      ]
+    },
+    {
+      "id": "updates",
+      "title": {
+        "zh": "图集与手记",
+        "chinese-traditional": "圖集與手記",
+        "en": "Updates"
+      },
+      "description": {
+        "zh": "查看示例内容与记录。",
+        "chinese-traditional": "查看示例內容與紀錄。",
+        "en": "Explore the sample content."
+      },
+      "count": {
+        "zh": "进入档案",
+        "chinese-traditional": "進入檔案",
+        "en": "Explore"
+      },
+      "updated": "2026-10",
+      "target": "updates.html",
+      "visual": "network",
+      "terms": [
+        {
+          "text": "图集与手记",
+          "chinese-traditional": "圖集與手記",
+          "en": "Updates",
+          "x": 48,
+          "y": 44,
+          "size": "core"
+        },
+        {
+          "text": "档案",
+          "chinese-traditional": "檔案",
+          "en": "Archive",
+          "x": 23,
+          "y": 28,
+          "size": "main"
+        }
+      ]
+    }
+  ],
+  "generatedBy": "content/homepage.yml"
+}

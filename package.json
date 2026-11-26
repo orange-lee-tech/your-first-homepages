@@ -1,0 +1,27 @@
+{
+  "name": "your-first-homepages",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/content-pipeline.mjs && node scripts/build-assets.mjs && node scripts/build-records.mjs && node scripts/build-archive-data.mjs",
+    "build:check": "node scripts/content-pipeline.mjs --check && node scripts/build-assets.mjs --check && node scripts/build-records.mjs --check && node scripts/build-archive-data.mjs --check",
+    "build:content": "node scripts/content-pipeline.mjs",
+    "build:content:check": "node scripts/content-pipeline.mjs --check",
+    "build:assets": "node scripts/build-assets.mjs",
+    "build:assets:check": "node scripts/build-assets.mjs --check",
+    "build:records": "node scripts/build-records.mjs",
+    "build:records:check": "node scripts/build-records.mjs --check",
+    "build:archive": "node scripts/build-archive-data.mjs",
+    "build:archive:check": "node scripts/build-archive-data.mjs --check",
+    "new-post": "node scripts/new-post.mjs",
+    "check": "node scripts/validate-content.mjs && node scripts/validate-records.mjs && npm run check:site-contracts",
+    "ci": "npm run build:check && npm run check",
+    "check:site-contracts": "node scripts/check-site-contracts.mjs"
+  },
+  "dependencies": {
+    "gray-matter": "^4.0.3",
+    "js-yaml": "^4.1.0",
+    "opencc-js": "^1.0.5"
+  }
+}

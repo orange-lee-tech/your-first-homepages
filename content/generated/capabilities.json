@@ -1,0 +1,125 @@
+{
+  "version": 2,
+  "page": {
+    "title": {
+      "zh": "能力与证据",
+      "chinese-traditional": "能力與證據",
+      "en": "Capabilities"
+    },
+    "description": {
+      "zh": "探索虚构示例，了解档案组织方式。",
+      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
+      "en": "Explore how the fictional archive is organized."
+    },
+    "eyebrow": {
+      "zh": "工程实践",
+      "chinese-traditional": "工程實踐",
+      "en": "Engineering"
+    }
+  },
+  "items": [
+    {
+      "id": "engineering",
+      "title": {
+        "zh": "工程实践",
+        "chinese-traditional": "工程實踐",
+        "en": "Engineering"
+      },
+      "definition": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "levels": [
+        {
+          "year": 2026,
+          "level": 3,
+          "primary": true
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "CSV"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+            "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+            "en": "Recorded water levels after rainfall and compared readings in a chart."
+          },
+          "target": "projects.html#record-rain-garden-monitor"
+        }
+      ]
+    },
+    {
+      "id": "research",
+      "title": {
+        "zh": "观察与研究",
+        "chinese-traditional": "觀察與研究",
+        "en": "Field research"
+      },
+      "definition": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "levels": [
+        {
+          "year": 2026,
+          "level": 3,
+          "primary": true
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "CSV"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+            "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+            "en": "Recorded water levels after rainfall and compared readings in a chart."
+          },
+          "target": "projects.html#record-rain-garden-monitor"
+        }
+      ]
+    },
+    {
+      "id": "collaboration",
+      "title": {
+        "zh": "协作交付",
+        "chinese-traditional": "協作交付",
+        "en": "Collaboration"
+      },
+      "definition": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "levels": [
+        {
+          "year": 2026,
+          "level": 3,
+          "primary": true
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "CSV"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+            "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+            "en": "Recorded water levels after rainfall and compared readings in a chart."
+          },
+          "target": "projects.html#record-rain-garden-monitor"
+        }
+      ]
+    }
+  ],
+  "generatedBy": "content/capabilities.yml"
+}

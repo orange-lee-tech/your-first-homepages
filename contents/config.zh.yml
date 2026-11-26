@@ -1,0 +1,20 @@
+{
+  "title": "旷野档案馆",
+  "page-top-title": "林屿",
+  "posts": [
+    {
+      "title": "从空白到第一张观测图",
+      "date": "2026-10-12",
+      "file": "2026-10-12-field-note.md"
+    }
+  ],
+  "show-images": [
+    "field-study.svg"
+  ],
+  "person-images": [
+    "workspace.svg"
+  ],
+  "design-images": [
+    "project-board.svg"
+  ]
+}

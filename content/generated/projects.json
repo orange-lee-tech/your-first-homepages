@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "page": {
+    "title": {
+      "zh": "项目目录",
+      "chinese-traditional": "專案目錄",
+      "en": "Projects"
+    },
+    "description": {
+      "zh": "探索虚构示例，了解档案组织方式。",
+      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
+      "en": "Explore how the fictional archive is organized."
+    }
+  },
+  "items": [
+    {
+      "id": "rain-garden-monitor",
+      "category": "engineering",
+      "status": "active",
+      "featured": true,
+      "updated": "2026-10",
+      "title": {
+        "zh": "雨水花园观测仪",
+        "chinese-traditional": "雨水花園觀測儀",
+        "en": "Rain garden monitor"
+      },
+      "summary": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "tags": [
+        "CSV",
+        "Sensors"
+      ]
+    },
+    {
+      "id": "field-notes-kit",
+      "category": "software",
+      "status": "active",
+      "featured": false,
+      "updated": "2026-09",
+      "title": {
+        "zh": "野外笔记工具",
+        "chinese-traditional": "野外筆記工具",
+        "en": "Field notes kit"
+      },
+      "summary": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "tags": [
+        "Markdown"
+      ]
+    }
+  ],
+  "generatedBy": "content/projects.yml"
+}

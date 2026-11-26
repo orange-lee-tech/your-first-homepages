@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "page": {
+    "kind": "knowledge",
+    "title": {
+      "zh": "知识库",
+      "chinese-traditional": "知識庫",
+      "en": "Knowledge base"
+    },
+    "description": {
+      "zh": "探索虚构示例，了解档案组织方式。",
+      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
+      "en": "Explore how the fictional archive is organized."
+    },
+    "eyebrow": {
+      "zh": "观察与研究",
+      "chinese-traditional": "觀察與研究",
+      "en": "Field research"
+    }
+  },
+  "items": [
+    {
+      "id": "recording-basics",
+      "category": "engineering",
+      "title": {
+        "zh": "观察记录方法",
+        "chinese-traditional": "觀察記錄方法",
+        "en": "Observation notes"
+      },
+      "summary": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "tags": [
+        "Notes"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "updated": "2026-10-12",
+  "page": {
+    "title": {
+      "zh": "项目履历",
+      "chinese-traditional": "專案履歷",
+      "en": "Portfolio records"
+    },
+    "description": {
+      "zh": "探索虚构示例，了解档案组织方式。",
+      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
+      "en": "Explore how the fictional archive is organized."
+    }
+  },
+  "items": [
+    {
+      "id": "rain-garden-monitor",
+      "kind": "engineering",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "featured": true,
+      "timelineDate": "2026-10",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "雨水花园观测仪",
+        "chinese-traditional": "雨水花園觀測儀",
+        "en": "Rain garden monitor"
+      },
+      "period": "2026-10",
+      "role": {
+        "zh": "项目记录者",
+        "chinese-traditional": "專案記錄者",
+        "en": "Project recorder"
+      },
+      "summary": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "context": {
+        "zh": "为工作坊制作可复验的小实验。",
+        "chinese-traditional": "為工作坊製作可複驗的小實驗。",
+        "en": "Built a repeatable workshop experiment."
+      },
+      "actions": [
+        {
+          "zh": "整理观察尺度和记录表。",
+          "chinese-traditional": "整理觀察尺度和紀錄表。",
+          "en": "Documented measurement units and the log."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+          "en": "Recorded water levels after rainfall and compared readings in a chart."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "工程实践",
+          "chinese-traditional": "工程實踐",
+          "en": "Engineering"
+        }
+      ],
+      "capabilities": [
+        "engineering"
+      ],
+      "target": "projects.html#record-rain-garden-monitor",
+      "media": [
+        {
+          "path": "static/assets/show/field-study.svg",
+          "alt": {
+            "zh": "演示观测图",
+            "chinese-traditional": "演示觀測圖",
+            "en": "Sample chart"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ],
+      "relatedPost": "2026-10-12-field-note.md"
+    },
+    {
+      "id": "field-note-study",
+      "kind": "research",
+      "pages": [
+        "learning",
+        "capabilities"
+      ],
+      "size": "extended",
+      "featured": true,
+      "timelineDate": "2025-05",
+      "timelineType": "progress",
+      "title": {
+        "zh": "雨后土壤观察",
+        "chinese-traditional": "雨後土壤觀察",
+        "en": "Soil after rainfall"
+      },
+      "period": "2025-05",
+      "role": {
+        "zh": "项目记录者",
+        "chinese-traditional": "專案記錄者",
+        "en": "Project recorder"
+      },
+      "summary": {
+        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+        "en": "Recorded water levels after rainfall and compared readings in a chart."
+      },
+      "context": {
+        "zh": "为工作坊制作可复验的小实验。",
+        "chinese-traditional": "為工作坊製作可複驗的小實驗。",
+        "en": "Built a repeatable workshop experiment."
+      },
+      "actions": [
+        {
+          "zh": "整理观察尺度和记录表。",
+          "chinese-traditional": "整理觀察尺度和紀錄表。",
+          "en": "Documented measurement units and the log."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
+          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
+          "en": "Recorded water levels after rainfall and compared readings in a chart."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "工程实践",
+          "chinese-traditional": "工程實踐",
+          "en": "Engineering"
+        }
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "target": "learning.html#research",
+      "media": [
+        {
+          "path": "static/assets/平面设计/project-board.svg",
+          "alt": {
+            "zh": "演示观测图",
+            "chinese-traditional": "演示觀測圖",
+            "en": "Sample chart"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ],
+      "relatedPost": "2026-10-12-field-note.md"
+    }
+  ],
+  "generatedBy": "content/records.yml"
+}

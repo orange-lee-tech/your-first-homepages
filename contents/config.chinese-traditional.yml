@@ -1,0 +1,20 @@
+{
+  "title": "曠野檔案館",
+  "page-top-title": "林嶼",
+  "posts": [
+    {
+      "title": "從空白到第一張觀測圖",
+      "date": "2026-10-12",
+      "file": "2026-10-12-field-note.md"
+    }
+  ],
+  "show-images": [
+    "field-study.svg"
+  ],
+  "person-images": [
+    "workspace.svg"
+  ],
+  "design-images": [
+    "project-board.svg"
+  ]
+}
