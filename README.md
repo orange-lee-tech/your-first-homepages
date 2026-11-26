@@ -9,6 +9,10 @@
 3. 修改内容后按 `Ctrl+C` 停止预览，再运行 `npm run preview` 重建。需要检查内容时运行 `npm run check`。
 4. 在你的 Fork 中打开 Settings → Pages，选择从分支发布，选 `main` 和 `/(root)`。
 
+### 下载已构建的预览
+
+登录 GitHub，打开 [Actions](../../actions/workflows/verify.yml)，选择一次成功的运行，在底部 **Artifacts** 下载 `homepage-preview`。也可在该工作流页面点击 **Run workflow** 重新构建。ZIP 解压后，在包含 `index.html` 的目录运行 `npx --yes http-server . -a 127.0.0.1 -p 8080`，然后打开 `http://127.0.0.1:8080/`。
+
 | 模块 | 内容入口 |
 | --- | --- |
 | 个人资料、导航入口、时间线与雷达 | `content/homepage.yml` |
