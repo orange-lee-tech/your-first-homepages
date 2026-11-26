@@ -1,5 +1,6 @@
 import base64, gzip, html as h, json, mimetypes, re, math
 from pathlib import Path
+from subprocess import run
 from urllib.parse import unquote,urlsplit,urljoin
 from lxml import html
 
@@ -52,6 +53,18 @@ async function start(){
    if(rail)rail.style.height=100*view.scrollY/Math.max(1,doc.documentElement.scrollHeight-view.innerHeight)+'%';
   };
   if(sectionLinks.length){updateSection();doc.defaultView.addEventListener('scroll',updateSection,{passive:true});}
+  const closeTimelineEvents=()=>{
+   doc.querySelectorAll('.timeline-event.is-open').forEach(item=>{
+    item.classList.remove('is-open');
+    item.querySelector('.event-node').setAttribute('aria-expanded','false');
+   });
+  };
+  doc.addEventListener('keydown',e=>{
+   if(e.key!=='Escape')return;
+   const open=doc.querySelector('.timeline-event.is-open');
+   closeTimelineEvents();
+   open?.querySelector('.event-node').focus();
+  });
   doc.addEventListener('click',e=>{
    const target=e.target.closest('a[data-offline-route]');
    if(target){
@@ -62,19 +75,16 @@ async function start(){
     return;
    }
    selectRadarYear(e.target.closest('[data-radar-year]'));
-   const toggle=e.target.closest('[data-timeline-toggle-year]');
-   if(toggle){
-    const expanded=toggle.closest('.timeline-row').classList.toggle('is-expanded');
-    toggle.setAttribute('aria-expanded',String(expanded));
-    toggle.textContent=(expanded?'收起 ':'展开 ')+toggle.dataset.progressCount+' 条进展';
-   }
    const event=e.target.closest('.timeline-event');
-   const wasOpen=event?.classList.contains('is-open');
-   doc.querySelectorAll('.timeline-event.is-open').forEach(item=>item.classList.remove('is-open'));
-   if(event&&!wasOpen){
-    event.classList.add('is-open');
-    selectRadarYear(doc.querySelector('[data-radar-year="'+event.dataset.year+'"]'));
-    doc.querySelector('#timeline-link-message').textContent='已联动能力雷达 · '+event.dataset.year;
+   if(!e.target.closest('.event-detail')){
+    const wasOpen=event?.classList.contains('is-open');
+    closeTimelineEvents();
+    if(event&&!wasOpen){
+     event.classList.add('is-open');
+     event.querySelector('.event-node').setAttribute('aria-expanded','true');
+     selectRadarYear(doc.querySelector('[data-radar-year="'+event.dataset.year+'"]'));
+     doc.querySelector('#timeline-link-message').textContent='已联动能力雷达 · '+event.dataset.year;
+    }
    }
    const filter=e.target.closest('[data-category]');
    if(filter && filter.closest('#projects-filters')){
@@ -115,28 +125,33 @@ def fill(doc,id,value):
   for item in html.fragments_fromstring(value):
    if isinstance(item,str):el.text=(el.text or '')+item
    else:el.append(item)
-def menu():return ''.join(f'<a href="{link}">{text}</a> ' for link,text in personal_nav)
-def timeline_rows(events):
- rows=[]
- for row_index,year in enumerate(sorted({event['year'] for event in events})):
-  items=[event for event in events if event['year']==year]
-  reverse=row_index%2==1
-  nodes=[]
-  for index,event in enumerate(items):
-   visual_index=len(items)-1-index if reverse else index
-   position=16+68*visual_index/(len(items)-1) if len(items)>1 else 50
-   edge=' edge-start' if position<25 else ' edge-end' if position>75 else ''
-   classes=('is-milestone' if event['type']=='milestone' else 'is-progress')+(' label-up' if index%2==0 else ' label-down')+edge
-   title=zh(event['title'])
-   link=f'<a href="/{esc(event["target"])}">查看详情 →</a>' if event.get('target') else ''
-   date=esc(event.get('date',year))
-   nodes.append(f'<div class="timeline-event {classes}" style="left:{position}%" data-year="{year}"><button type="button" class="event-node" aria-label="{title}，{date}"></button><span class="event-label">{title}</span><div class="event-detail"><span class="event-date">{date}</span><strong>{title}</strong><span>{zh(event["summary"])}</span>{link}</div></div>')
-  count=sum(event['type']!='milestone' for event in items)
-  toggle=(f'<button class="timeline-progress-toggle" type="button" data-timeline-toggle-year="{year}" data-progress-count="{count}" aria-expanded="false">展开 {count} 条进展</button>') if count else ''
-  direction='is-rtl' if reverse else 'is-ltr'
-  state=' has-collapsible-progress' if count else ''
-  rows.append(f'<div class="timeline-row {direction}{state}"><strong class="timeline-year">{year}</strong><span class="timeline-direction" aria-hidden="true">→</span>{"".join(nodes)}{toggle}</div>')
- return ''.join(rows)
+def run_node(code, module, value):
+ result = run(['node', '--input-type=module', '-e', code, str(module.resolve())],
+              input=value, capture_output=True, text=True, encoding='utf-8', check=True)
+ return result.stdout
+
+def timeline_rows(events, root):
+ return run_node("""
+   import { readFileSync } from 'node:fs';
+   import { pathToFileURL } from 'node:url';
+   const { renderTimelineMarkup } = await import(pathToFileURL(process.argv[1]).href);
+   const events = JSON.parse(readFileSync(0, 'utf8'));
+   process.stdout.write(renderTimelineMarkup(events, {
+     text: value => typeof value === 'string' ? value : value?.zh,
+     href: value => value,
+     detail: '查看详情',
+   }));
+ """, root / 'static/js/archive-timeline.mjs', json.dumps(events, ensure_ascii=False))
+
+def markdown(text, root):
+ return run_node("""
+   import { readFileSync } from 'node:fs';
+   import { runInNewContext } from 'node:vm';
+   const context = {};
+   runInNewContext(readFileSync(process.argv[1], 'utf8'), context);
+   process.stdout.write(context.marked.parse(readFileSync(0, 'utf8')));
+ """, root / 'static/js/marked.min.js', text)
+
 def portal_cards(items):
  cards=[]
  for item in items:
@@ -152,7 +167,10 @@ def personal(doc,key,root):
   postlink='<p><a href="/post.html">阅读手记</a></p>' if it.get('relatedPost') else ''
   return f'<article class="portfolio-record" id="record-{it["id"]}"><h3>{zh(it["title"])}</h3><p>{zh(it["summary"])}</p><details><summary>展开完整记录</summary><p>{zh(it.get("context",""))}</p><ul>{extra}</ul>{result}{images}{postlink}</details></article>'
  for el in doc.xpath('//*[@data-archive-chrome]'):
-  el.append(html.fragment_fromstring('<nav class="unified-links" aria-label="站点导航" style="display:flex;gap:1.5rem;flex-wrap:wrap;padding:1rem 5vw">'+menu()+'</nav>'))
+  active_key='/updates.html' if key.startswith('/notes/') or key=='/post.html' else key
+  links=''.join('<a href="'+link+'"'+(' aria-current="page"' if link==active_key else '')+'>'+label+'</a>' for link,label in personal_nav)
+  el.set('class','unified-chrome')
+  el.append(html.fragment_fromstring('<div class="subpage-shell unified-chrome-inner"><a href="/" class="unified-brand"><span class="unified-brand-mark" aria-hidden="true"></span>旷野档案馆</a><nav class="unified-nav" aria-label="站点导航">'+links+'</nav></div>'))
  records=load('records')['items']
  if key=='/':
   d=load('homepage');p=d['profile']
@@ -178,21 +196,42 @@ def personal(doc,key,root):
   doc.xpath('//*[@id="year-switch"]')[0].set('data-current-year',str(d['radar']['defaultYear']))
   fill(doc,'radar-current-state','当前')
   fill(doc,'identity-ports','<a href="mailto:hello@example.com">Email · hello@example.com</a>')
-  fill(doc,'timeline-list',timeline_rows(d['timeline']['events']))
+  fill(doc,'timeline-list',timeline_rows(d['timeline']['events'], root))
   fill(doc,'archive-portals',portal_cards(d['portals']))
-  doc.find('head').append(html.fragment_fromstring('<style>.timeline-event:focus-within .event-detail{display:block}.timeline-event .event-node{padding:0;cursor:pointer}.timeline-event .event-node:focus-visible{outline:2px solid #f4c071;outline-offset:4px}@media(max-width:760px){.timeline-event .event-node::before{content:"";position:absolute;inset:-11px}}</style>'))
  elif key=='/projects.html':
   catalog=load('projects')
   fill(doc,'projects-count',str(len(catalog['items'])))
-  fill(doc,'projects-filters',''.join(f'<button type="button" class="catalog-filter{" is-active" if k=="all" else ""}" data-category="{k}" aria-pressed="{str(k=="all").lower()}">{v}</button> ' for k,v in [('all','全部'),('engineering','工程'),('software','软件')]))
-  fill(doc,'projects-grid',''.join(f'<article class="project-card" data-preview-category="{it["category"]}"><h2>{zh(it["title"])}</h2><p>{zh(it["summary"])}</p><a href="#record-{esc(it["id"])}">查看相关记录 →</a></article>' for it in catalog['items']))
+  names={'all':'全部','engineering':'工程','research':'研究','software':'软件','active':'进行中','completed':'已完成','archived':'已归档'}
+  categories=['all', *dict.fromkeys(it['category'] for it in catalog['items'])]
+  buttons=[]
+  for category in categories:
+   active=category=='all'
+   buttons.append(f'<button type="button" class="catalog-filter{" is-active" if active else ""}" data-category="{esc(category)}" aria-pressed="{str(active).lower()}">{esc(names.get(category,category))}</button>')
+  fill(doc,'projects-filters',''.join(buttons))
+  def project(it):
+   category=it['category']
+   tags=''.join(f'<span>{esc(tag)}</span>' for tag in it.get('tags',[]))
+   return (f'<article class="archive-catalog-card" data-project-category="{esc(category)}" data-preview-category="{esc(category)}">'
+           f'<div class="catalog-card-header"><span class="catalog-card-index">{esc(names.get(category,category))}</span><span>{esc(it.get("updated",""))}</span></div>'
+           f'<h2>{zh(it["title"])}</h2><p>{zh(it["summary"])}</p><div class="project-tags">{tags}</div>'
+           f'<div class="project-links"><a href="#record-{esc(it["id"])}">查看相关记录 →</a></div></article>')
+  fill(doc,'projects-grid',''.join(project(it) for it in catalog['items']))
   fill(doc,'collaboration-grid',''.join(record(it) for it in records if 'projects' in it['pages']))
  elif key=='/learning.html':
-  fill(doc,'interests-content','<p>'+esc((root/'contents/zh/interests.md').read_text().strip())+'</p>')
+  fill(doc,'interests-content',markdown((root/'contents/zh/interests.md').read_text(), root))
   fill(doc,'research-list',''.join(record(it) for it in records if 'learning' in it['pages']))
-  fill(doc,'knowledge-grid',''.join(f'<article class="learning-record"><h3>{zh(it["title"])}</h3><p>{zh(it["summary"])}</p></article>' for it in load('knowledge')['items']))
+  fill(doc,'knowledge-grid',''.join(f'<article class="learning-card"><h3>{zh(it["title"])}</h3><p>{zh(it["summary"])}</p></article>' for it in load('knowledge')['items']))
  elif key=='/capabilities.html':
-  fill(doc,'capability-list',''.join(f'<article class="capability-entry" id="{it["id"]}"><h2>{zh(it["title"])}</h2><p>{zh(it["definition"])}</p>'+''.join(f'<p><a href="/{esc(e["target"])}">{zh(e["text"])}</a></p>' for e in it['evidence'])+'</article>' for it in load('capabilities')['items']))
+  capabilities=load('capabilities')['items']
+  fill(doc,'capability-index',''.join(f'<a href="#{esc(it["id"])}">{zh(it["title"])}</a>' for it in capabilities))
+  def capability(it):
+   levels=''.join(f'<span class="level-chip{" is-primary" if item.get("primary") else ""}">{item["year"]} · 等级 {item["level"]}</span>' for item in it.get('levels',[]))
+   tools=''.join(f'<span class="level-chip">{esc(tool)}</span>' for tool in it.get('tools',[]))
+   evidence=''.join(f'<li><a href="/{esc(e["target"])}">{zh(e["text"])}</a></li>' for e in it['evidence'])
+   return (f'<article class="capability-entry" id="{esc(it["id"])}"><div><h2>{zh(it["title"])}</h2></div>'
+           f'<div><p class="capability-definition">{zh(it["definition"])}</p><div class="level-history">{levels}</div>'
+           f'<div class="level-history">{tools}</div><ul class="evidence-list">{evidence}</ul></div></article>')
+  fill(doc,'capability-list',''.join(capability(it) for it in capabilities))
   fill(doc,'honors-content',''.join(record(it) for it in records if it['pages']==['capabilities']))
  elif key=='/updates.html':
   manifest=load('content-index')
@@ -208,12 +247,12 @@ def personal(doc,key,root):
   gallery_css='<style>.offline-viewport{overflow:hidden}.offline-track{display:flex;width:max-content;animation:offline-marquee var(--duration) linear infinite;animation-direction:var(--direction)}.offline-sequence{display:flex;flex:none;gap:1rem;padding-right:1rem}.offline-track:hover,.offline-track:focus-within{animation-play-state:paused}@keyframes offline-marquee{to{transform:translateX(-50%)}}@media(prefers-reduced-motion:reduce){.offline-viewport{overflow:auto}.offline-track{animation:none}}</style>'
   doc.find('head').append(html.fragment_fromstring(gallery_css))
   posts=''.join(f'<a class="update-post-card" href="/notes/{esc(Path(m["file"]).stem)}.html"><time>{esc(m["date"])}</time><h3>{esc(m["title"])}</h3></a>' for m in manifest['posts']['zh'])
-  fill(doc,'updates-stream','<section id="images" class="media-rows">'+gallery+'</section><section id="documents" class="learning-record"><h2>手记</h2><div class="post-card-grid">'+posts+'</div></section>')
+  fill(doc,'updates-stream','<section id="images" class="media-archive-section"><header class="media-archive-header"><h2>图片档案</h2><p>五组影像，记录从日常观察到项目交付的过程。</p></header><div class="media-rows">'+gallery+'</div></section><section id="documents" class="update-block documents-block"><header class="update-block-header"><h2>手记</h2></header><div class="post-card-grid">'+posts+'</div></section>')
  elif key.startswith('/notes/') or key=='/post.html':
   file=next((root/'posts/zh').glob('*field-note.md')) if key=='/post.html' else root/'posts/zh'/f'{Path(key).stem}.md'
   parts=file.read_text().split('---',2)
   title=re.search(r'title:\s*(.*?)\s*$',parts[1],re.M)[1].strip('"')
-  fill(doc,'post-title',esc(title));fill(doc,'post-body','<p>'+esc(parts[2].strip())+'</p>')
+  fill(doc,'post-title',esc(title));fill(doc,'post-body',markdown(parts[2].strip(), root))
 def pack(title,root,dest):
  keys=['/','/projects.html','/learning.html','/capabilities.html','/updates.html','/post.html']+['/notes/'+p.stem+'.html' for p in sorted((root/'posts/zh').glob('*.md'))]
  pages, styles={},{}

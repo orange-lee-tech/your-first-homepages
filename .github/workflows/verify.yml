@@ -26,6 +26,7 @@ jobs:
               test -s out/index.html
               grep -q '林屿' /tmp/template-home.html
               curl -fsS http://127.0.0.1:3100/projects.html -o /dev/null
+              curl -fsSI http://127.0.0.1:3100/static/js/archive-timeline.mjs | tr -d '\r' | grep -qi '^Content-Type: text/javascript'
               curl -fsS http://127.0.0.1:3100/content/generated/projects.json -o /dev/null
               exit 0
             fi
@@ -47,6 +48,13 @@ jobs:
         with:
           name: homepage-preview-offline
           path: preview/homepage-preview.html
+          if-no-files-found: error
+      - name: Upload timeline screenshot
+        if: github.event_name != 'pull_request'
+        uses: actions/upload-artifact@v4
+        with:
+          name: homepage-timeline-check
+          path: preview/homepage-timeline.png
           if-no-files-found: error
       - name: Upload HTML preview ZIP
         if: github.event_name != 'pull_request'

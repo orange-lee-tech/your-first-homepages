@@ -77,7 +77,11 @@ async function checkHomepageContract() {
   const indexPath = path.join(ROOT, 'index.html');
   const jsPath = path.join(ROOT, 'static', 'js', 'archive-homepage.js');
   const cssPath = path.join(ROOT, 'static', 'css', 'archive.css');
-  const [index, js, css] = await Promise.all([read(indexPath), read(jsPath), read(cssPath)]);
+  const timelinePath = path.join(ROOT, 'static', 'js', 'archive-timeline.mjs');
+  const offlinePath = path.join(ROOT, 'scripts', 'build-offline-preview.py');
+  const [index, js, css, timeline, offline] = await Promise.all(
+    [indexPath, jsPath, cssPath, timelinePath, offlinePath].map(read)
+  );
 
   if (!/<html lang="zh-CN">/.test(index)) {
     failures.push('Homepage default document language must be zh-CN.');
@@ -89,23 +93,18 @@ async function checkHomepageContract() {
     failures.push('Homepage must load archive-homepage.js.');
   }
 
-  for (const marker of ['timeline-progress-toggle', 'has-collapsible-progress', 'expandedTimelineYears']) {
-    if (!js.includes(marker)) failures.push(`Homepage mobile timeline contract missing JS marker: ${marker}`);
+  if (!js.includes('renderTimelineMarkup') || !offline.includes('renderTimelineMarkup')) {
+    failures.push('Homepage and offline preview must use the shared timeline renderer.');
   }
-
+  for (const marker of ['timeline-row', 'is-ltr', 'is-rtl', 'event-node', 'event-detail']) {
+    if (!timeline.includes(marker)) failures.push(`Shared timeline markup is missing: ${marker}`);
+  }
+  for (const marker of ['.timeline-row::before', '.timeline-row:not(:last-child)::after', '.timeline-event.is-open .event-detail']) {
+    if (!css.includes(marker)) failures.push(`Timeline styles are missing: ${marker}`);
+  }
   const singleSelectorForEach = js.split(/\r?\n/).find((line) => /^\s*\$\([^;]+\)\.forEach\s*\(/.test(line));
   if (singleSelectorForEach) {
-    failures.push(`Homepage selector contract violated: $() returns one element and cannot be iterated with .forEach(). Offending line: ${singleSelectorForEach.trim()}`);
-  }
-  for (const selector of [
-    "document.querySelectorAll('.timeline-progress-toggle').forEach",
-    "document.querySelectorAll('.timeline-event').forEach",
-    "document.querySelectorAll('.timeline-event.is-open').forEach"
-  ]) {
-    if (!js.includes(selector)) failures.push(`Homepage timeline collection selector missing: ${selector}`);
-  }
-  for (const marker of ['.timeline-progress-toggle', '.timeline-row.has-collapsible-progress:not(.is-expanded) .timeline-event.is-progress']) {
-    if (!css.includes(marker)) failures.push(`Homepage mobile timeline contract missing CSS marker: ${marker}`);
+    failures.push(`Homepage selector contract violated: $() returns one element: ${singleSelectorForEach.trim()}`);
   }
 
   const rootPages = [

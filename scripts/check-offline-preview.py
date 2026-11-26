@@ -2,6 +2,22 @@
 from pathlib import Path
 from playwright.sync_api import expect, sync_playwright
 
+def assert_chain(site):
+    board = site.locator("#timeline-list")
+    expect(board.locator(".timeline-row")).to_have_count(3)
+    expect(board.locator(".timeline-row.is-rtl")).to_have_count(1)
+    expect(board.locator(".timeline-event .event-detail:visible")).to_have_count(0)
+    assert board.locator(".timeline-row").first.evaluate(
+        "(row) => getComputedStyle(row, '::before').display !== 'none' && "
+        "getComputedStyle(row, '::before').height === '2px' && "
+        "getComputedStyle(row, '::after').borderRightWidth === '2px'"
+    ), "the first year must visibly connect to the second year"
+    assert board.locator(".timeline-row").nth(1).evaluate(
+        "(row) => getComputedStyle(row, '::after').borderLeftWidth === '2px'"
+    ), "the second year must visibly turn and connect to the third year"
+    expect(board.locator(".timeline-event .event-node:visible")).to_have_count(18)
+
+
 with sync_playwright() as playwright:
     browser = playwright.chromium.launch()
     page = browser.new_page(offline=True, viewport={"width": 1440, "height": 900})
@@ -13,14 +29,20 @@ with sync_playwright() as playwright:
     expect(site.locator(".portal-card")).to_have_count(4)
     expect(site.locator(".portal-card .cloud-term")).to_have_count(20)
     expect(site.locator("#archive-state")).to_have_count(0)
-    expect(site.locator(".timeline-row")).to_have_count(3)
-    expect(site.locator(".timeline-row.is-rtl")).to_have_count(1)
-
+    assert_chain(site)
     site.locator('[data-section-link="timeline"]').click()
+    site.locator("#timeline .archive-shell").screenshot(path="preview/homepage-timeline.png", animations="disabled")
+    page.set_viewport_size({"width": 390, "height": 844})
+    assert_chain(site)
+    page.set_viewport_size({"width": 1440, "height": 900})
     site.locator(".timeline-row").first.locator(".event-node").first.click()
     expect(site.locator("#radar-heading")).to_have_text("2024")
+    expect(site.locator(".timeline-event.is-open .event-node")).to_have_attribute("aria-expanded", "true")
     site.locator(".timeline-event.is-open a").click()
     expect(site.locator("#projects-grid article")).to_have_count(8)
+    expect(site.locator("#projects-grid .archive-catalog-card")).to_have_count(8)
+    site.get_by_role("button", name="研究", exact=True).click()
+    expect(site.locator('#projects-grid article:visible')).to_have_count(2)
     site.get_by_role("button", name="工程", exact=True).click()
     expect(site.locator('#projects-grid article:visible').first).to_be_visible()
     expect(site.locator('#projects-grid article:visible:not([data-preview-category="engineering"])')).to_have_count(0)

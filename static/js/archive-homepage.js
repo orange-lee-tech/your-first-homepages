@@ -1,3 +1,5 @@
+import { renderTimelineMarkup } from "./archive-timeline.mjs";
+
 (() => {
   const LANGUAGES = ['zh', 'chinese-traditional', 'en'];
   const HTML_LANG = { zh: 'zh-CN', 'chinese-traditional': 'zh-Hant', en: 'en' };
@@ -18,7 +20,7 @@
       primary: '主线 ◆',
       timelineKicker: '02 / 形成轨迹',
       timelineTitle: '形成轨迹',
-      timelineDescription: '普通事件是轨迹上的小节点，里程碑以更大的黄铜节点主动标记。',
+      timelineDescription: '点击节点查看记录，并切换到对应年份的能力雷达。',
       archiveKicker: '03 / 档案入口',
       archiveTitle: '档案入口',
       archiveDescription: '四个入口，连接完整个人内容世界。',
@@ -47,7 +49,7 @@
       primary: '主線 ◆',
       timelineKicker: '02 / 形成軌跡',
       timelineTitle: '形成軌跡',
-      timelineDescription: '普通事件是軌跡上的小節點，里程碑以較大的黃銅節點主動標記。',
+      timelineDescription: '點擊節點查看記錄，並切換到對應年份的能力雷達。',
       archiveKicker: '03 / 檔案入口',
       archiveTitle: '檔案入口',
       archiveDescription: '四個入口，連接完整個人內容世界。',
@@ -76,7 +78,7 @@
       primary: 'PRIMARY ◆',
       timelineKicker: '02 / TIMELINE',
       timelineTitle: 'Formation Path',
-      timelineDescription: 'Progress events remain small ticks; milestones are actively labeled with larger brass nodes.',
+      timelineDescription: 'Select a node to read its record and switch the capability radar to that year.',
       archiveKicker: '03 / ARCHIVE',
       archiveTitle: 'Archive Portals',
       archiveDescription: 'Four entrances into the complete personal content world.',
@@ -120,7 +122,6 @@
   let language = 'zh';
   let data = null;
   let selectedYear = CURRENT_YEAR;
-  const expandedTimelineYears = new Set();
 
   const $ = (selector, root = document) => root.querySelector(selector);
   const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
@@ -422,119 +423,44 @@
     renderRadar(years.find((year) => year.year === data.radar.defaultYear) || years.at(-1));
   }
 
-  function eventPosition(index, count, isRtl) {
-    if (count <= 1) return 50;
-    const visualIndex = isRtl ? count - 1 - index : index;
-    return 16 + visualIndex * (68 / (count - 1));
-  }
-
-  function timelineEventMarkup(event, index, count, isRtl) {
-    const position = eventPosition(index, count, isRtl);
-    const edgeClass = position < 25 ? ' edge-start' : position > 75 ? ' edge-end' : '';
-    const labelClass = index % 2 === 0 ? ' label-up' : ' label-down';
-    const milestone = event.type === 'milestone';
-    const title = escapeHtml(localized(event.title));
-    const summary = escapeHtml(localized(event.summary));
-    const href = escapeHtml(safeHref(event.target));
-    const capabilityText = (event.capabilityIds || []).join(' · ');
-
-    return `
-      <button class="timeline-event ${milestone ? 'is-milestone' : 'is-progress'}${labelClass}${edgeClass}"
-        type="button" style="left:${position}%" data-year="${event.year}"
-        data-capabilities="${escapeHtml(capabilityText)}"
-        aria-label="${title}, ${escapeHtml(event.date || String(event.year))}">
-        <span class="event-node" aria-hidden="true"></span>
-        <span class="event-label">${title}</span>
-        <span class="event-detail" role="tooltip">
-          <span class="event-date">${escapeHtml(event.date || String(event.year))}</span>
-          <strong>${title}</strong>
-          <span>${summary}</span>
-          ${event.target ? `<a href="${href}">${escapeHtml(COPY[language].detail)} →</a>` : ''}
-        </span>
-      </button>
-    `;
-  }
-
-  function timelineToggleLabel(count, expanded) {
-    if (language === 'en') {
-      return `${expanded ? 'Collapse' : 'Show'} ${count} ${count === 1 ? 'progress item' : 'progress items'}`;
-    }
-    const action = expanded
-      ? (language === 'zh' ? '收起' : '收起')
-      : (language === 'zh' ? '展开' : '展開');
-    const unit = language === 'zh' ? '条进展' : '條進展';
-    return `${action} ${count} ${unit}`;
-  }
-
   function renderTimeline() {
-    const grouped = new Map();
-    data.timeline.events.forEach((event) => {
-      if (!grouped.has(event.year)) grouped.set(event.year, []);
-      grouped.get(event.year).push(event);
+    const board = $('#timeline-list');
+    board.innerHTML = renderTimelineMarkup(data.timeline.events, {
+      text: localized,
+      href: safeHref,
+      detail: COPY[language].detail,
     });
 
-    const mobile = window.matchMedia('(max-width: 760px)').matches;
-    const years = [...grouped.keys()].sort((a, b) => a - b);
-    $('#timeline-list').innerHTML = years.map((year, rowIndex) => {
-      const events = grouped.get(year);
-      const isRtl = rowIndex % 2 === 1;
-      const progressCount = events.filter((event) => event.type !== 'milestone').length;
-      const expanded = expandedTimelineYears.has(year);
-      const mobileClasses = mobile && progressCount
-        ? ` has-collapsible-progress${expanded ? ' is-expanded' : ''}`
-        : '';
-      return `
-        <div class="timeline-row ${isRtl ? 'is-rtl' : 'is-ltr'}${mobileClasses}" data-timeline-year="${year}">
-          <strong class="timeline-year">${year}</strong>
-          <span class="timeline-direction" aria-hidden="true">→</span>
-          ${events.map((event, index) => timelineEventMarkup(event, index, events.length, isRtl)).join('')}
-          ${mobile && progressCount ? `
-            <button class="timeline-progress-toggle" type="button"
-              data-timeline-toggle-year="${year}" data-progress-count="${progressCount}"
-              aria-expanded="${expanded}">
-              ${escapeHtml(timelineToggleLabel(progressCount, expanded))}
-            </button>
-          ` : ''}
-        </div>
-      `;
-    }).join('');
-
-    document.querySelectorAll('.timeline-progress-toggle').forEach((toggle) => {
-      toggle.addEventListener('click', () => {
-        const year = Number(toggle.dataset.timelineToggleYear);
-        const row = toggle.closest('.timeline-row');
-        if (!row || !Number.isFinite(year)) return;
-        const expanded = !row.classList.contains('is-expanded');
-        row.classList.toggle('is-expanded', expanded);
-        if (expanded) expandedTimelineYears.add(year);
-        else expandedTimelineYears.delete(year);
-        toggle.setAttribute('aria-expanded', String(expanded));
-        toggle.textContent = timelineToggleLabel(Number(toggle.dataset.progressCount || 0), expanded);
+    function closeEvents() {
+      board.querySelectorAll('.timeline-event.is-open').forEach((item) => {
+        item.classList.remove('is-open');
+        item.querySelector('.event-node').setAttribute('aria-expanded', 'false');
       });
-    });
+    }
 
-    document.querySelectorAll('.timeline-event').forEach((button) => {
-      button.addEventListener('click', (event) => {
-        if (event.target.closest('a')) return;
-        const wasOpen = button.classList.contains('is-open');
-        document.querySelectorAll('.timeline-event.is-open').forEach((item) => item.classList.remove('is-open'));
-        button.classList.toggle('is-open', !wasOpen);
-        if (!wasOpen) {
-          const year = Number(button.dataset.year);
-          const snapshot = data.radar.years.find((item) => item.year === year);
-          if (snapshot) renderRadar(snapshot);
-          setText(
-            'timeline-link-message',
-            `${COPY[language].linked}: ${year}${button.dataset.capabilities ? ` · ${button.dataset.capabilities}` : ''}`
-          );
-        }
-      });
-    });
-
-    document.addEventListener('click', (event) => {
-      if (!event.target.closest('.timeline-event') && !window.matchMedia('(max-width: 760px)').matches) {
-        document.querySelectorAll('.timeline-event.is-open').forEach((item) => item.classList.remove('is-open'));
+    board.addEventListener('click', (event) => {
+      const item = event.target.closest('.timeline-event');
+      if (!item || event.target.closest('.event-detail')) return;
+      const wasOpen = item.classList.contains('is-open');
+      closeEvents();
+      if (!wasOpen) {
+        item.classList.add('is-open');
+        item.querySelector('.event-node').setAttribute('aria-expanded', 'true');
+        const year = Number(item.dataset.year);
+        const snapshot = data.radar.years.find((entry) => entry.year === year);
+        if (snapshot) renderRadar(snapshot);
+        setText('timeline-link-message',
+          `${COPY[language].linked}: ${year}${item.dataset.capabilities ? ` · ${item.dataset.capabilities}` : ''}`);
       }
+    });
+    document.addEventListener('click', (event) => {
+      if (!event.target.closest('.timeline-event')) closeEvents();
+    });
+    board.addEventListener('keydown', (event) => {
+      if (event.key !== 'Escape') return;
+      const open = board.querySelector('.timeline-event.is-open');
+      closeEvents();
+      open?.querySelector('.event-node').focus();
     });
   }
 

@@ -7,7 +7,7 @@
   <meta name="author" content="Lin Yu" />
   <title>Field Archive · Lin Yu</title>
   <link rel="icon" type="image/svg+xml" href="static/assets/favicon.svg" />
-  <link rel="stylesheet" href="static/css/archive.css?v=graphite-archive-5" />
+  <link rel="stylesheet" href="static/css/archive.css?v=graphite-archive-6" />
   <link rel="stylesheet" href="static/css/archive-pages.css?v=archive-ia-2" />
   <link rel="stylesheet" href="static/css/records-home.css?v=portfolio-7" />
 </head>
@@ -107,11 +107,11 @@
 
     <section class="archive-screen timeline-screen" id="timeline" aria-labelledby="timeline-title">
       <div class="archive-shell">
-        <div class="archive-visually-hidden">
+        <header class="timeline-intro">
           <p id="timeline-kicker">02 / TIMELINE</p>
           <h2 id="timeline-title">形成轨迹</h2>
-          <p id="timeline-description"></p>
-        </div>
+          <p id="timeline-description">点击节点查看记录，并切换到对应年份的能力雷达。</p>
+        </header>
 
         <div class="timeline-board" id="timeline-list" aria-live="polite"></div>
         <p class="timeline-link-message" id="timeline-link-message" aria-live="polite"></p>
@@ -159,6 +159,6 @@
 
   <p class="archive-state" id="archive-state" role="status" aria-live="polite">Loading archive…</p>
   <script src="static/js/archive-chrome.js?v=privacy-metrics-1"></script>
-  <script src="static/js/archive-homepage.js?v=timeline-fold-2"></script>
+  <script type="module" src="static/js/archive-homepage.js?v=timeline-fold-3"></script>
 </body>
 </html>

@@ -686,9 +686,29 @@ a:focus-visible {
   font-size: 9px;
 }
 
+.timeline-intro {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  gap: .45rem 1.35rem;
+  margin-bottom: .9rem;
+}
+.timeline-intro #timeline-kicker {
+  flex: 0 0 100%;
+  margin: 0;
+  color: var(--ice);
+  font: 600 .72rem/1.4 "IBM Plex Mono", monospace;
+  letter-spacing: .09em;
+}
+.timeline-intro h2 { margin: 0; font-size: clamp(1.5rem, 3.2vw, 2.5rem); }
+.timeline-intro #timeline-description { max-width: 35em; margin: 0; color: var(--muted); font-size: .92rem; }
 .timeline-board {
   position: relative;
-  min-height: 518px;
+  --timeline-row-height: 168px;
+  --timeline-axis: calc(var(--timeline-row-height) / 2);
+  --timeline-turn: 52px;
+  --timeline-stroke: 2px;
+  min-height: 0;
   overflow: visible;
   border: 1px solid var(--line);
   border-radius: var(--radius);
@@ -702,16 +722,17 @@ a:focus-visible {
 
 .timeline-row {
   position: relative;
-  height: 168px;
+  height: var(--timeline-row-height);
   margin: 0 42px;
+  isolation: isolate;
 }
 
 .timeline-row::before {
   content: "";
   position: absolute;
-  top: 84px;
-  left: 54px;
-  right: 54px;
+  top: var(--timeline-axis);
+  left: calc(var(--timeline-turn) + var(--timeline-stroke));
+  right: calc(var(--timeline-turn) + var(--timeline-stroke));
   height: 2px;
   background: linear-gradient(90deg, rgba(120, 214, 232, .35), var(--ice), rgba(120, 214, 232, .35));
 }
@@ -723,9 +744,9 @@ a:focus-visible {
 .timeline-row:not(:last-child)::after {
   content: "";
   position: absolute;
-  top: 84px;
-  width: 52px;
-  height: 168px;
+  top: var(--timeline-axis);
+  width: var(--timeline-turn);
+  height: calc(var(--timeline-row-height) + var(--timeline-stroke));
   border: 2px solid var(--ice);
   border-left: 0;
   border-radius: 0 54px 54px 0;
@@ -767,7 +788,7 @@ a:focus-visible {
 
 .timeline-event {
   position: absolute;
-  top: 84px;
+  top: var(--timeline-axis);
   z-index: 7;
   width: 26px;
   height: 26px;
@@ -781,6 +802,8 @@ a:focus-visible {
 
 .timeline-event .event-node {
   position: absolute;
+  padding: 0;
+  cursor: pointer;
   top: 50%;
   left: 50%;
   display: block;
@@ -864,9 +887,10 @@ a:focus-visible {
 .timeline-event.edge-start .event-detail { left: -8px; transform: none; }
 .timeline-event.edge-end .event-detail { left: auto; right: -8px; transform: none; }
 
-.timeline-event:hover .event-detail,
-.timeline-event:focus-visible .event-detail,
+.timeline-event.is-open { z-index: 9; }
+.timeline-row:has(.timeline-event.is-open) { z-index: 2; }
 .timeline-event.is-open .event-detail { display: block; }
+.timeline-event .event-node:focus-visible { outline: 2px solid var(--ice); outline-offset: 4px; }
 
 .event-date {
   display: block;
@@ -1132,7 +1156,6 @@ a:focus-visible {
   .profile-grid { grid-template-columns: 1fr; }
   .identity-card { min-height: auto; }
   .radar-card { min-height: 600px; }
-  .timeline-board { min-height: 520px; }
   .timeline-row { margin-inline: 24px; }
   .portal-card-inner { grid-template-columns: 1fr; }
   .portal-copy p { -webkit-line-clamp: 2; }
@@ -1218,126 +1241,6 @@ a:focus-visible {
   .radar-summary { max-width: none; }
   .scale-legend { width: 100%; }
 
-  .timeline-board {
-    min-height: 0;
-    padding: 8px 0 8px 34px;
-    overflow: visible;
-  }
-
-  .timeline-row,
-  .timeline-row.is-ltr,
-  .timeline-row.is-rtl {
-    height: auto;
-    margin: 0;
-    padding: 22px 16px 10px 28px;
-    border-left: 2px solid rgba(120, 214, 232, .55);
-  }
-
-  .timeline-row::before,
-  .timeline-row::after,
-  .timeline-direction { display: none; }
-
-  .timeline-year,
-  .timeline-row.is-ltr .timeline-year,
-  .timeline-row.is-rtl .timeline-year {
-    position: static;
-    display: block;
-    margin: 0 0 12px;
-    font-size: 22px;
-  }
-
-  .timeline-event {
-    position: relative;
-    top: auto;
-    left: auto !important;
-    display: grid;
-    grid-template-columns: 22px minmax(0, 1fr);
-    gap: 12px;
-    width: 100%;
-    height: auto;
-    min-height: 48px;
-    margin: 0 0 9px;
-    padding: 7px 0;
-    text-align: left;
-    transform: none;
-  }
-
-  .timeline-event .event-node {
-    position: relative;
-    top: auto;
-    left: auto;
-    grid-column: 1;
-    grid-row: 1;
-    align-self: start;
-    margin-top: 4px;
-    transform: none;
-  }
-
-  .timeline-event:hover .event-node,
-  .timeline-event:focus-visible .event-node,
-  .timeline-event.is-open .event-node { transform: scale(1.12); }
-
-  .event-label {
-    position: static;
-    grid-column: 2;
-    grid-row: 1;
-    width: auto;
-    color: var(--text);
-    font-size: 14px;
-    text-align: left;
-    transform: none;
-  }
-
-  .timeline-event.is-progress .event-label {
-    display: block;
-    color: var(--muted);
-    font-weight: 500;
-  }
-
-  .event-detail,
-  .timeline-event.label-up .event-detail,
-  .timeline-event.label-down .event-detail,
-  .timeline-event.edge-start .event-detail,
-  .timeline-event.edge-end .event-detail {
-    position: static;
-    grid-column: 2;
-    width: auto;
-    margin-top: 4px;
-    transform: none;
-  }
-
-
-  .timeline-row.has-collapsible-progress:not(.is-expanded) .timeline-event.is-progress {
-    display: none;
-  }
-
-  .timeline-progress-toggle {
-    display: inline-flex;
-    align-items: center;
-    min-height: 34px;
-    margin: 2px 0 8px 34px;
-    padding: 6px 10px;
-    border: 1px solid rgba(120, 214, 232, .28);
-    border-radius: 999px;
-    background: rgba(120, 214, 232, .06);
-    color: var(--ice);
-    font-family: 'IBM Plex Mono', monospace;
-    font-size: 11px;
-    font-weight: 500;
-    line-height: 1.3;
-    cursor: pointer;
-  }
-
-  .timeline-progress-toggle::after {
-    content: "↓";
-    margin-left: 7px;
-    transition: transform 160ms ease;
-  }
-
-  .timeline-progress-toggle[aria-expanded="true"]::after {
-    transform: rotate(180deg);
-  }
-
   .portal-grid {
     grid-template-columns: 1fr;
     grid-template-rows: none;
@@ -1374,8 +1277,21 @@ a:focus-visible {
   }
 }
 
-@media (min-width: 761px) {
-  .timeline-event.is-progress .event-label { display: none; }
+.timeline-event.is-progress .event-label { display: none; }
+
+@media (max-width: 760px) {
+  .timeline-board { --timeline-row-height: 140px; --timeline-turn: 22px; }
+  .timeline-row { margin-inline: 7px; }
+  .timeline-row::before { left: var(--timeline-turn); right: var(--timeline-turn); }
+  .timeline-row:not(:last-child)::after { border-radius: 0 26px 26px 0; }
+  .timeline-row.is-rtl:not(:last-child)::after { border-radius: 26px 0 0 26px; }
+  .timeline-year { top: .45rem; font-size: 1.25rem; }
+  .timeline-direction { display: none; }
+  .event-label { width: clamp(5.2rem, 24vw, 8rem); font-size: .72rem; }
+  .timeline-event.label-up .event-label { bottom: 20px; }
+  .timeline-event.label-down .event-label { top: 22px; }
+  .event-detail { width: min(13.5rem, 64vw); }
+  .timeline-event.is-progress .event-node::before { content: ""; position: absolute; inset: -9px; }
 }
 
 body.is-paper-chapter .archive-brand { color: var(--paper-text); text-shadow: none; }

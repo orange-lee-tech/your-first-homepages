@@ -169,7 +169,7 @@
         }).join('');
         const tags = (item.tags || []).map((tag) => `<span>${ArchiveChrome.escapeHtml(tag)}</span>`).join('');
         return `
-          <article class="archive-catalog-card" id="${ArchiveChrome.escapeHtml(item.id || `project-${index + 1}`)}">
+          <article class="archive-catalog-card" data-project-category="${ArchiveChrome.escapeHtml(item.category)}" id="${ArchiveChrome.escapeHtml(item.id || `project-${index + 1}`)}">
             <div class="catalog-card-header">
               <span class="catalog-card-index">${String(index + 1).padStart(2, '0')} · ${ArchiveChrome.escapeHtml(categoryLabel(item.category))}</span>
               <span class="project-status">${ArchiveChrome.escapeHtml(categoryLabel(item.status) || item.updated || '')}</span>
