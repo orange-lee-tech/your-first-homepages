@@ -17,7 +17,8 @@
     "new-post": "node scripts/new-post.mjs",
     "check": "node scripts/validate-content.mjs && node scripts/validate-records.mjs && npm run check:site-contracts",
     "ci": "npm run build:check && npm run check",
-    "check:site-contracts": "node scripts/check-site-contracts.mjs"
+    "check:site-contracts": "node scripts/check-site-contracts.mjs",
+    "preview": "npm run build && node scripts/preview.mjs"
   },
   "dependencies": {
     "gray-matter": "^4.0.3",

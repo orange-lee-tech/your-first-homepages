@@ -4,9 +4,10 @@
 
 ## 预览与发布
 
-1. 本地在根目录运行 `python3 -m http.server 8000`（Windows 可用 `py -m http.server 8000`），打开 `http://localhost:8000/`。页面经 HTTP 读取数据。
-2. 修改内容后运行 `npm install`、`npm run build`、`npm run check`。首次只预览时可以直接使用仓库中的示例构建产物。
-3. 在你的 Fork 中打开 Settings → Pages，选择从分支发布，选 `main` 和 `/(root)`。
+1. 安装 Node.js 24，在仓库根目录运行一次 `npm install`。
+2. 运行 `npm run preview`，它会重新生成内容数据、把 HTML 和资源复制到 `out/`，并启动本地服务。打开终端显示的 `http://127.0.0.1:8000/`。入口文件是 `out/index.html`，通过本地地址访问时，项目数据、图片和多页导航才能正常加载。
+3. 修改内容后按 `Ctrl+C` 停止预览，再运行 `npm run preview` 重建。需要检查内容时运行 `npm run check`。
+4. 在你的 Fork 中打开 Settings → Pages，选择从分支发布，选 `main` 和 `/(root)`。
 
 | 模块 | 内容入口 |
 | --- | --- |
