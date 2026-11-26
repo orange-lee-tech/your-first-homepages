@@ -666,34 +666,58 @@
         "en": "Projects"
       },
       "description": {
-        "zh": "查看示例内容与记录。",
-        "chinese-traditional": "查看示例內容與紀錄。",
-        "en": "Explore the sample content."
+        "zh": "从雨水花园观测仪到野外笔记工具，找到原型、模型与交付记录。",
+        "chinese-traditional": "從雨水花園觀測儀到野外筆記工具，找到原型、模型與交付紀錄。",
+        "en": "From the rain garden monitor to field notes tools, explore prototypes, models and delivery records."
       },
       "count": {
-        "zh": "进入档案",
-        "chinese-traditional": "進入檔案",
-        "en": "Explore"
+        "zh": "项目目录 · 履历记录",
+        "chinese-traditional": "專案目錄 · 履歷紀錄",
+        "en": "Projects · Records"
       },
       "updated": "2026-10",
       "target": "projects.html#project-assets",
       "visual": "network",
       "terms": [
         {
-          "text": "项目档案",
-          "chinese-traditional": "專案檔案",
-          "en": "Projects",
-          "x": 48,
-          "y": 44,
+          "text": "工程原型",
+          "chinese-traditional": "工程原型",
+          "en": "Prototypes",
+          "x": 50,
+          "y": 49,
           "size": "core"
         },
         {
-          "text": "档案",
-          "chinese-traditional": "檔案",
-          "en": "Archive",
-          "x": 23,
-          "y": 28,
+          "text": "现场观测",
+          "chinese-traditional": "現場觀測",
+          "en": "Fieldwork",
+          "x": 27,
+          "y": 25,
           "size": "main"
+        },
+        {
+          "text": "排水模型",
+          "chinese-traditional": "排水模型",
+          "en": "Modelling",
+          "x": 72,
+          "y": 74,
+          "size": "main"
+        },
+        {
+          "text": "开源工具",
+          "chinese-traditional": "開源工具",
+          "en": "Tools",
+          "x": 75,
+          "y": 23,
+          "size": "support"
+        },
+        {
+          "text": "迭代交付",
+          "chinese-traditional": "迭代交付",
+          "en": "Delivery",
+          "x": 23,
+          "y": 75,
+          "size": "support"
         }
       ]
     },
@@ -705,34 +729,58 @@
         "en": "Learning"
       },
       "description": {
-        "zh": "查看示例内容与记录。",
-        "chinese-traditional": "查看示例內容與紀錄。",
-        "en": "Explore the sample content."
+        "zh": "把兴趣、现场研究与知识笔记放在同一处，从问题一路找到方法。",
+        "chinese-traditional": "把興趣、現場研究與知識筆記放在同一處，從問題一路找到方法。",
+        "en": "Follow questions from field observations to methods and notes."
       },
       "count": {
-        "zh": "进入档案",
-        "chinese-traditional": "進入檔案",
-        "en": "Explore"
+        "zh": "兴趣 · 研究 · 知识库",
+        "chinese-traditional": "興趣 · 研究 · 知識庫",
+        "en": "Interests · Research · Notes"
       },
       "updated": "2026-10",
       "target": "learning.html#research",
       "visual": "orbit",
       "terms": [
         {
-          "text": "学习与研究",
-          "chinese-traditional": "學習與研究",
-          "en": "Learning",
-          "x": 48,
-          "y": 44,
+          "text": "观察与方法",
+          "chinese-traditional": "觀察與方法",
+          "en": "Methods",
+          "x": 50,
+          "y": 49,
           "size": "core"
         },
         {
-          "text": "档案",
-          "chinese-traditional": "檔案",
-          "en": "Archive",
-          "x": 23,
-          "y": 28,
+          "text": "雨后土壤",
+          "chinese-traditional": "雨後土壤",
+          "en": "Soil study",
+          "x": 27,
+          "y": 25,
           "size": "main"
+        },
+        {
+          "text": "树荫记录",
+          "chinese-traditional": "樹蔭紀錄",
+          "en": "Shade",
+          "x": 72,
+          "y": 74,
+          "size": "main"
+        },
+        {
+          "text": "知识笔记",
+          "chinese-traditional": "知識筆記",
+          "en": "Notes",
+          "x": 75,
+          "y": 23,
+          "size": "support"
+        },
+        {
+          "text": "采样复盘",
+          "chinese-traditional": "採樣複盤",
+          "en": "Sampling",
+          "x": 23,
+          "y": 75,
+          "size": "support"
         }
       ]
     },
@@ -744,34 +792,58 @@
         "en": "Capabilities"
       },
       "description": {
-        "zh": "查看示例内容与记录。",
-        "chinese-traditional": "查看示例內容與紀錄。",
-        "en": "Explore the sample content."
+        "zh": "按能力追到对应的项目、工具与产出，看到实践怎样留下证据。",
+        "chinese-traditional": "按能力追到對應的專案、工具與產出，看到實踐怎樣留下證據。",
+        "en": "Connect capabilities to the projects, tools and evidence they came from."
       },
       "count": {
-        "zh": "进入档案",
-        "chinese-traditional": "進入檔案",
-        "en": "Explore"
+        "zh": "11 个能力方向",
+        "chinese-traditional": "11 個能力方向",
+        "en": "11 capability areas"
       },
       "updated": "2026-10",
       "target": "capabilities.html",
-      "visual": "network",
+      "visual": "hierarchy",
       "terms": [
         {
-          "text": "能力与证据",
-          "chinese-traditional": "能力與證據",
-          "en": "Capabilities",
-          "x": 48,
-          "y": 44,
+          "text": "能力证据",
+          "chinese-traditional": "能力證據",
+          "en": "Evidence",
+          "x": 50,
+          "y": 49,
           "size": "core"
         },
         {
-          "text": "档案",
-          "chinese-traditional": "檔案",
-          "en": "Archive",
-          "x": 23,
-          "y": 28,
+          "text": "验证测试",
+          "chinese-traditional": "驗證測試",
+          "en": "Testing",
+          "x": 27,
+          "y": 25,
           "size": "main"
+        },
+        {
+          "text": "数据分析",
+          "chinese-traditional": "資料分析",
+          "en": "Analysis",
+          "x": 72,
+          "y": 74,
+          "size": "main"
+        },
+        {
+          "text": "团队协作",
+          "chinese-traditional": "團隊協作",
+          "en": "Teamwork",
+          "x": 75,
+          "y": 23,
+          "size": "support"
+        },
+        {
+          "text": "交付复盘",
+          "chinese-traditional": "交付複盤",
+          "en": "Review",
+          "x": 23,
+          "y": 75,
+          "size": "support"
         }
       ]
     },
@@ -783,34 +855,58 @@
         "en": "Updates"
       },
       "description": {
-        "zh": "查看示例内容与记录。",
-        "chinese-traditional": "查看示例內容與紀錄。",
-        "en": "Explore the sample content."
+        "zh": "浏览五行实践图集，也可以打开手记读现场记录与图表复盘。",
+        "chinese-traditional": "瀏覽五行實踐圖集，也可以打開手記讀現場紀錄與圖表複盤。",
+        "en": "Browse five gallery rows and read field notes and visual reviews."
       },
       "count": {
-        "zh": "进入档案",
-        "chinese-traditional": "進入檔案",
-        "en": "Explore"
+        "zh": "38 张图 · 6 篇手记",
+        "chinese-traditional": "38 張圖 · 6 篇手記",
+        "en": "38 images · 6 notes"
       },
       "updated": "2026-10",
       "target": "updates.html",
-      "visual": "network",
+      "visual": "stamp",
       "terms": [
         {
-          "text": "图集与手记",
-          "chinese-traditional": "圖集與手記",
-          "en": "Updates",
-          "x": 48,
-          "y": 44,
+          "text": "图像手记",
+          "chinese-traditional": "圖像手記",
+          "en": "Field notes",
+          "x": 50,
+          "y": 49,
           "size": "core"
         },
         {
-          "text": "档案",
-          "chinese-traditional": "檔案",
-          "en": "Archive",
-          "x": 23,
-          "y": 28,
+          "text": "现场图集",
+          "chinese-traditional": "現場圖集",
+          "en": "Gallery",
+          "x": 27,
+          "y": 25,
           "size": "main"
+        },
+        {
+          "text": "设计过程",
+          "chinese-traditional": "設計過程",
+          "en": "Design",
+          "x": 72,
+          "y": 74,
+          "size": "main"
+        },
+        {
+          "text": "档案样例",
+          "chinese-traditional": "檔案樣例",
+          "en": "Records",
+          "x": 75,
+          "y": 23,
+          "size": "support"
+        },
+        {
+          "text": "观察复盘",
+          "chinese-traditional": "觀察複盤",
+          "en": "Reflection",
+          "x": 23,
+          "y": 75,
+          "size": "support"
         }
       ]
     }

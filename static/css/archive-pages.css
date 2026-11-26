@@ -1201,3 +1201,54 @@ body.archive-subpage {
   }
 }
 
+
+/* Subpage reading system: shared paper, with a chapter accent per section. */
+.archive-subpage {
+  --chapter-ink: #214353;
+  --chapter-color: #185b72;
+  --chapter-tint: #dce9ea;
+}
+.archive-subpage[data-archive-page="learning"] { --chapter-color: #365e53; --chapter-tint: #e0e8dd; }
+.archive-subpage[data-archive-page="capabilities"] { --chapter-color: #73562e; --chapter-tint: #eee6d5; }
+.archive-subpage[data-archive-page="updates"] { --chapter-color: #315967; --chapter-tint: #e1eaeb; }
+.archive-subpage .value-hero,
+.archive-subpage .reading-paper-header {
+  position: relative;
+  isolation: isolate;
+  padding: clamp(1.45rem, 3.6vw, 3.75rem);
+  border: 1px solid color-mix(in srgb, var(--chapter-color) 28%, transparent);
+  border-radius: 22px;
+  background: linear-gradient(126deg, #fbf9f2 26%, var(--chapter-tint));
+  color: var(--chapter-ink);
+}
+.archive-subpage .value-hero::after,
+.archive-subpage .reading-paper-header::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  border-radius: inherit;
+  background: repeating-radial-gradient(ellipse at 100% 0%, transparent 0 22px, color-mix(in srgb, var(--chapter-color) 13%, transparent) 23px 24px, transparent 25px 38px);
+  mask-image: linear-gradient(110deg, transparent 48%, black);
+  pointer-events: none;
+}
+.archive-subpage .value-hero h1,
+.archive-subpage .reading-paper-header h1 { color: var(--chapter-ink); font-size: clamp(2.5rem, 5.8vw, 5.4rem); letter-spacing: -.045em; }
+.archive-subpage .page-value-statement,
+.archive-subpage .page-catalog-note { color: #3b5660; }
+.archive-subpage .value-hero .subpage-eyebrow,
+.archive-subpage .reading-paper-header .subpage-eyebrow { color: var(--chapter-color); }
+.archive-subpage .anchor-index a {
+  border-radius: .5rem;
+  border-color: color-mix(in srgb, var(--chapter-color) 30%, transparent);
+}
+.archive-subpage .section-heading { border-bottom-color: color-mix(in srgb, var(--chapter-color) 28%, transparent); }
+.archive-subpage .project-card,
+.archive-subpage .capability-entry,
+.archive-subpage .learning-record,
+.archive-subpage .update-post-card { border-radius: 14px; }
+.archive-subpage .reading-paper { padding-top: 0; }
+@media (max-width: 640px) {
+  .archive-subpage .value-hero,
+  .archive-subpage .reading-paper-header { border-radius: 16px; }
+}

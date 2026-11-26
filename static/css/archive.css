@@ -1420,3 +1420,9 @@ body.is-paper-chapter .rail-line span { background: var(--paper-link); }
   background: repeating-radial-gradient(ellipse at 110% 115%, transparent 0 19px, rgba(131, 168, 151, .17) 20px 21px, transparent 22px 34px);
   mask-image: linear-gradient(135deg, transparent 34%, black 94%);
 }
+
+/* Portal lettering and markings share the same column and spacing rules. */
+.portal-copy { gap: .2rem; }
+.portal-meta { padding-top: .8rem; }
+.portal-cloud { background: radial-gradient(ellipse at 55% 50%, rgba(29,95,122,.07), transparent 68%); }
+.portal-card:focus-visible { outline: 2px solid var(--paper-link); outline-offset: 3px; }
