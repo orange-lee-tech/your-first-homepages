@@ -1,39 +1,85 @@
 {
   "version": 1,
   "page": {
-    "kind": "research",
     "title": {
       "zh": "研究记录",
-      "chinese-traditional": "研究紀錄",
+      "chinese-traditional": "研究记录",
       "en": "Research"
     },
     "description": {
-      "zh": "探索虚构示例，了解档案组织方式。",
-      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
-      "en": "Explore how the fictional archive is organized."
+      "zh": "使用可直接替换的虚构记录，展示内容如何组织和交叉关联。",
+      "chinese-traditional": "使用可直接替换的虚构记录，展示内容如何组织和交叉关联。",
+      "en": "Fictional examples demonstrate how to arrange and connect content."
     },
+    "kind": "research",
     "eyebrow": {
-      "zh": "观察与研究",
-      "chinese-traditional": "觀察與研究",
-      "en": "Field research"
+      "zh": "研究记录",
+      "chinese-traditional": "研究记录",
+      "en": "Research"
     }
   },
   "items": [
     {
-      "id": "soil-observation",
-      "category": "research",
+      "id": "field-note-study",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-06",
       "title": {
         "zh": "雨后土壤观察",
-        "chinese-traditional": "雨後土壤觀察",
+        "chinese-traditional": "雨后土壤观察",
         "en": "Soil after rainfall"
       },
       "summary": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "记录三种地表在同一次降雨后的干燥过程。",
+        "chinese-traditional": "记录三种地表在同一次降雨后的干燥过程。",
+        "en": "A worked example for soil after rainfall."
       },
       "tags": [
-        "Field work"
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-07",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-07",
+      "title": {
+        "zh": "树荫与热舒适",
+        "chinese-traditional": "树荫与热舒适",
+        "en": "Shade and thermal comfort"
+      },
+      "summary": {
+        "zh": "把温度读数和步行路线配对，整理观察限制。",
+        "chinese-traditional": "把温度读数和步行路线配对，整理观察限制。",
+        "en": "A worked example for shade and thermal comfort."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-31",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2026-07",
+      "title": {
+        "zh": "场地采样方法复盘",
+        "chinese-traditional": "场地采样方法复盘",
+        "en": "Field sampling review"
+      },
+      "summary": {
+        "zh": "并列呈现重复读数、异常记录和解释边界。",
+        "chinese-traditional": "并列呈现重复读数、异常记录和解释边界。",
+        "en": "A worked example for field sampling review."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
       ]
     }
   ]

@@ -34,9 +34,9 @@
       "en": "Engineer and field recorder"
     },
     "thesis": {
-      "zh": "把身边的问题做成可测试、可分享的小项目。",
-      "chinese-traditional": "把身邊的問題做成可測試、可分享的小專案。",
-      "en": "Turn everyday questions into testable projects."
+      "zh": "在河岸、社区花园和工作坊之间，用工程、图像与文字保存观察。",
+      "chinese-traditional": "在河岸、社區花園和工作坊之間，用工程、圖像與文字保存觀察。",
+      "en": "Fieldwork, prototypes, and visual records from a neighborhood workshop."
     },
     "status": {
       "zh": "虚构示例人物，记录原型和学习过程。",
@@ -114,20 +114,20 @@
     "currentYear": 2026,
     "years": [
       {
-        "year": 2025,
+        "year": 2024,
         "primary": "engineering",
         "snapshot": {
-          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-          "en": "Recorded water levels after rainfall and compared readings in a chart."
+          "zh": "从观测和记录入门，形成最小可验证原型。",
+          "chinese-traditional": "从观测和记录入门，形成最小可验证原型。",
+          "en": "Start with observations and a testable prototype."
         },
         "capabilities": [
           {
             "id": "engineering",
             "name": {
-              "zh": "工程实践",
-              "chinese-traditional": "工程實踐",
-              "en": "Engineering"
+              "zh": "原型与工程",
+              "chinese-traditional": "原型与工程",
+              "en": "Prototyping"
             },
             "level": 2
           },
@@ -135,19 +135,93 @@
             "id": "research",
             "name": {
               "zh": "观察与研究",
-              "chinese-traditional": "觀察與研究",
-              "en": "Field research"
+              "chinese-traditional": "观察与研究",
+              "en": "Research"
             },
             "level": 3
           },
           {
             "id": "collaboration",
             "name": {
-              "zh": "协作交付",
-              "chinese-traditional": "協作交付",
+              "zh": "团队协作",
+              "chinese-traditional": "团队协作",
               "en": "Collaboration"
             },
             "level": 4
+          },
+          {
+            "id": "design",
+            "name": {
+              "zh": "信息设计",
+              "chinese-traditional": "信息设计",
+              "en": "Information design"
+            },
+            "level": 5
+          },
+          {
+            "id": "documentation",
+            "name": {
+              "zh": "记录与写作",
+              "chinese-traditional": "记录与写作",
+              "en": "Documentation"
+            },
+            "level": 2
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "primary": "engineering",
+        "snapshot": {
+          "zh": "重点转向多人协作、数据分析和现场核验。",
+          "chinese-traditional": "重点转向多人协作、数据分析和现场核验。",
+          "en": "Practice collaboration and field verification."
+        },
+        "capabilities": [
+          {
+            "id": "engineering",
+            "name": {
+              "zh": "原型与工程",
+              "chinese-traditional": "原型与工程",
+              "en": "Prototyping"
+            },
+            "level": 3
+          },
+          {
+            "id": "collaboration",
+            "name": {
+              "zh": "团队协作",
+              "chinese-traditional": "团队协作",
+              "en": "Collaboration"
+            },
+            "level": 4
+          },
+          {
+            "id": "analysis",
+            "name": {
+              "zh": "数据分析",
+              "chinese-traditional": "数据分析",
+              "en": "Data analysis"
+            },
+            "level": 5
+          },
+          {
+            "id": "delivery",
+            "name": {
+              "zh": "工程交付",
+              "chinese-traditional": "工程交付",
+              "en": "Delivery"
+            },
+            "level": 2
+          },
+          {
+            "id": "testing",
+            "name": {
+              "zh": "验证与测试",
+              "chinese-traditional": "验证与测试",
+              "en": "Testing"
+            },
+            "level": 3
           }
         ]
       },
@@ -155,37 +229,55 @@
         "year": 2026,
         "primary": "engineering",
         "snapshot": {
-          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-          "en": "Recorded water levels after rainfall and compared readings in a chart."
+          "zh": "把观察、数据与交付连成完整的实践记录。",
+          "chinese-traditional": "把观察、数据与交付连成完整的实践记录。",
+          "en": "Connect field work, data and delivery."
         },
         "capabilities": [
           {
             "id": "engineering",
             "name": {
-              "zh": "工程实践",
-              "chinese-traditional": "工程實踐",
-              "en": "Engineering"
+              "zh": "原型与工程",
+              "chinese-traditional": "原型与工程",
+              "en": "Prototyping"
             },
-            "level": 3
+            "level": 4
           },
           {
             "id": "research",
             "name": {
               "zh": "观察与研究",
-              "chinese-traditional": "觀察與研究",
-              "en": "Field research"
+              "chinese-traditional": "观察与研究",
+              "en": "Research"
             },
-            "level": 4
+            "level": 5
           },
           {
-            "id": "collaboration",
+            "id": "analysis",
             "name": {
-              "zh": "协作交付",
-              "chinese-traditional": "協作交付",
-              "en": "Collaboration"
+              "zh": "数据分析",
+              "chinese-traditional": "数据分析",
+              "en": "Data analysis"
             },
             "level": 2
+          },
+          {
+            "id": "visualization",
+            "name": {
+              "zh": "数据可视化",
+              "chinese-traditional": "数据可视化",
+              "en": "Visualization"
+            },
+            "level": 3
+          },
+          {
+            "id": "planning",
+            "name": {
+              "zh": "项目规划",
+              "chinese-traditional": "项目规划",
+              "en": "Planning"
+            },
+            "level": 4
           }
         ]
       }
@@ -205,18 +297,18 @@
     "events": [
       {
         "id": "rain-garden-monitor",
-        "year": 2026,
-        "date": "2026-10",
+        "year": 2024,
+        "date": "2024-01",
         "type": "milestone",
         "title": {
           "zh": "雨水花园观测仪",
-          "chinese-traditional": "雨水花園觀測儀",
+          "chinese-traditional": "雨水花园观测仪",
           "en": "Rain garden monitor"
         },
         "summary": {
-          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-          "en": "Recorded water levels after rainfall and compared readings in a chart."
+          "zh": "采集雨后水位，并在同一坐标下比较三次观测。",
+          "chinese-traditional": "采集雨后水位，并在同一坐标下比较三次观测。",
+          "en": "A worked example for rain garden monitor."
         },
         "capabilityIds": [
           "engineering"
@@ -224,24 +316,344 @@
         "target": "projects.html#record-rain-garden-monitor"
       },
       {
-        "id": "field-note-study",
-        "year": 2025,
-        "date": "2025-05",
+        "id": "archive-example-02",
+        "year": 2024,
+        "date": "2024-02",
         "type": "progress",
         "title": {
-          "zh": "雨后土壤观察",
-          "chinese-traditional": "雨後土壤觀察",
-          "en": "Soil after rainfall"
+          "zh": "窗边温湿度站",
+          "chinese-traditional": "窗边温湿度站",
+          "en": "Window weather station"
         },
         "summary": {
-          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-          "en": "Recorded water levels after rainfall and compared readings in a chart."
+          "zh": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+          "chinese-traditional": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+          "en": "A worked example for window weather station."
         },
         "capabilityIds": [
           "research"
         ],
-        "target": "learning.html#research"
+        "target": "projects.html#record-archive-example-02"
+      },
+      {
+        "id": "archive-example-03",
+        "year": 2024,
+        "date": "2024-03",
+        "type": "progress",
+        "title": {
+          "zh": "步道雨水路径模型",
+          "chinese-traditional": "步道雨水路径模型",
+          "en": "Path drainage model"
+        },
+        "summary": {
+          "zh": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+          "chinese-traditional": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+          "en": "A worked example for path drainage model."
+        },
+        "capabilityIds": [
+          "collaboration"
+        ],
+        "target": "projects.html#record-archive-example-03"
+      },
+      {
+        "id": "archive-example-04",
+        "year": 2024,
+        "date": "2024-04",
+        "type": "milestone",
+        "title": {
+          "zh": "光照采样方案比较",
+          "chinese-traditional": "光照采样方案比较",
+          "en": "Light sampling comparison"
+        },
+        "summary": {
+          "zh": "对比等间隔和事件触发两种采样策略。",
+          "chinese-traditional": "对比等间隔和事件触发两种采样策略。",
+          "en": "A worked example for light sampling comparison."
+        },
+        "capabilityIds": [
+          "analysis"
+        ],
+        "target": "projects.html#record-archive-example-04"
+      },
+      {
+        "id": "archive-example-05",
+        "year": 2024,
+        "date": "2024-05",
+        "type": "progress",
+        "title": {
+          "zh": "再生纸吸水测试",
+          "chinese-traditional": "再生纸吸水测试",
+          "en": "Recycled paper absorption test"
+        },
+        "summary": {
+          "zh": "控制样品尺寸，记录不同纸材的吸水速度。",
+          "chinese-traditional": "控制样品尺寸，记录不同纸材的吸水速度。",
+          "en": "A worked example for recycled paper absorption test."
+        },
+        "capabilityIds": [
+          "design"
+        ],
+        "target": "projects.html#record-archive-example-05"
+      },
+      {
+        "id": "field-note-study",
+        "year": 2024,
+        "date": "2024-06",
+        "type": "progress",
+        "title": {
+          "zh": "雨后土壤观察",
+          "chinese-traditional": "雨后土壤观察",
+          "en": "Soil after rainfall"
+        },
+        "summary": {
+          "zh": "记录三种地表在同一次降雨后的干燥过程。",
+          "chinese-traditional": "记录三种地表在同一次降雨后的干燥过程。",
+          "en": "A worked example for soil after rainfall."
+        },
+        "capabilityIds": [
+          "documentation"
+        ],
+        "target": "learning.html#record-field-note-study"
+      },
+      {
+        "id": "archive-example-13",
+        "year": 2025,
+        "date": "2025-01",
+        "type": "milestone",
+        "title": {
+          "zh": "实验材料整理",
+          "chinese-traditional": "实验材料整理",
+          "en": "Lab material inventory"
+        },
+        "summary": {
+          "zh": "给工具、耗材和数据文件建立一致的编号。",
+          "chinese-traditional": "给工具、耗材和数据文件建立一致的编号。",
+          "en": "A worked example for lab material inventory."
+        },
+        "capabilityIds": [
+          "research"
+        ],
+        "target": "projects.html#record-archive-example-13"
+      },
+      {
+        "id": "archive-example-14",
+        "year": 2025,
+        "date": "2025-02",
+        "type": "progress",
+        "title": {
+          "zh": "观测日志交接",
+          "chinese-traditional": "观测日志交接",
+          "en": "Field log handoff"
+        },
+        "summary": {
+          "zh": "和下一组核对可复查、可重复的记录方式。",
+          "chinese-traditional": "和下一组核对可复查、可重复的记录方式。",
+          "en": "A worked example for field log handoff."
+        },
+        "capabilityIds": [
+          "collaboration"
+        ],
+        "target": "projects.html#record-archive-example-14"
+      },
+      {
+        "id": "archive-example-15",
+        "year": 2025,
+        "date": "2025-03",
+        "type": "progress",
+        "title": {
+          "zh": "小型展览搭建",
+          "chinese-traditional": "小型展览搭建",
+          "en": "Workshop pop-up exhibition"
+        },
+        "summary": {
+          "zh": "从动线、展签与安装清单三方面准备观测展。",
+          "chinese-traditional": "从动线、展签与安装清单三方面准备观测展。",
+          "en": "A worked example for workshop pop-up exhibition."
+        },
+        "capabilityIds": [
+          "analysis"
+        ],
+        "target": "projects.html#record-archive-example-15"
+      },
+      {
+        "id": "archive-example-16",
+        "year": 2025,
+        "date": "2025-04",
+        "type": "milestone",
+        "title": {
+          "zh": "河岸步道观察",
+          "chinese-traditional": "河岸步道观察",
+          "en": "Riverside path observation"
+        },
+        "summary": {
+          "zh": "以固定路线与时点收集可对比的记录。",
+          "chinese-traditional": "以固定路线与时点收集可对比的记录。",
+          "en": "A worked example for riverside path observation."
+        },
+        "capabilityIds": [
+          "design"
+        ],
+        "target": "projects.html#record-archive-example-16"
+      },
+      {
+        "id": "archive-example-17",
+        "year": 2025,
+        "date": "2025-05",
+        "type": "progress",
+        "title": {
+          "zh": "旧物修理工作坊",
+          "chinese-traditional": "旧物修理工作坊",
+          "en": "Repair workshop"
+        },
+        "summary": {
+          "zh": "把定位问题、备件检查和修复记录做成指引。",
+          "chinese-traditional": "把定位问题、备件检查和修复记录做成指引。",
+          "en": "A worked example for repair workshop."
+        },
+        "capabilityIds": [
+          "documentation"
+        ],
+        "target": "projects.html#record-archive-example-17"
+      },
+      {
+        "id": "archive-example-18",
+        "year": 2025,
+        "date": "2025-06",
+        "type": "progress",
+        "title": {
+          "zh": "周末社区导览",
+          "chinese-traditional": "周末社区导览",
+          "en": "Weekend community walk"
+        },
+        "summary": {
+          "zh": "设计一条以公共植物、图书角和工作坊为节点的路线。",
+          "chinese-traditional": "设计一条以公共植物、图书角和工作坊为节点的路线。",
+          "en": "A worked example for weekend community walk."
+        },
+        "capabilityIds": [
+          "delivery"
+        ],
+        "target": "projects.html#record-archive-example-18"
+      },
+      {
+        "id": "archive-example-25",
+        "year": 2026,
+        "date": "2026-01",
+        "type": "milestone",
+        "title": {
+          "zh": "实验记录规范练习",
+          "chinese-traditional": "实验记录规范练习",
+          "en": "Experiment logging practice"
+        },
+        "summary": {
+          "zh": "按清单完成样品编号、原始数据与图表的相互校验。",
+          "chinese-traditional": "按清单完成样品编号、原始数据与图表的相互校验。",
+          "en": "A worked example for experiment logging practice."
+        },
+        "capabilityIds": [
+          "collaboration"
+        ],
+        "target": "capabilities.html#record-archive-example-25"
+      },
+      {
+        "id": "archive-example-26",
+        "year": 2026,
+        "date": "2026-02",
+        "type": "progress",
+        "title": {
+          "zh": "野外笔记工具",
+          "chinese-traditional": "野外笔记工具",
+          "en": "Field notes kit"
+        },
+        "summary": {
+          "zh": "定义字段、自动汇总日志，并导出通用表格。",
+          "chinese-traditional": "定义字段、自动汇总日志，并导出通用表格。",
+          "en": "A worked example for field notes kit."
+        },
+        "capabilityIds": [
+          "analysis"
+        ],
+        "target": "projects.html#record-archive-example-26"
+      },
+      {
+        "id": "archive-example-27",
+        "year": 2026,
+        "date": "2026-03",
+        "type": "progress",
+        "title": {
+          "zh": "雨水数据图谱",
+          "chinese-traditional": "雨水数据图谱",
+          "en": "Rainwater visual atlas"
+        },
+        "summary": {
+          "zh": "从同一数据源输出时间图、对照表和摘要。",
+          "chinese-traditional": "从同一数据源输出时间图、对照表和摘要。",
+          "en": "A worked example for rainwater visual atlas."
+        },
+        "capabilityIds": [
+          "design"
+        ],
+        "target": "projects.html#record-archive-example-27"
+      },
+      {
+        "id": "archive-example-28",
+        "year": 2026,
+        "date": "2026-04",
+        "type": "milestone",
+        "title": {
+          "zh": "工作坊物料清单",
+          "chinese-traditional": "工作坊物料清单",
+          "en": "Workshop inventory"
+        },
+        "summary": {
+          "zh": "为共享工具提供搜索、分类和领用演示。",
+          "chinese-traditional": "为共享工具提供搜索、分类和领用演示。",
+          "en": "A worked example for workshop inventory."
+        },
+        "capabilityIds": [
+          "documentation"
+        ],
+        "target": "projects.html#record-archive-example-28"
+      },
+      {
+        "id": "archive-example-29",
+        "year": 2026,
+        "date": "2026-05",
+        "type": "progress",
+        "title": {
+          "zh": "项目档案生成器",
+          "chinese-traditional": "项目档案生成器",
+          "en": "Project archive generator"
+        },
+        "summary": {
+          "zh": "让 Markdown 内容自动生成项目卡片和目录。",
+          "chinese-traditional": "让 Markdown 内容自动生成项目卡片和目录。",
+          "en": "A worked example for project archive generator."
+        },
+        "capabilityIds": [
+          "delivery"
+        ],
+        "target": "projects.html#record-archive-example-29"
+      },
+      {
+        "id": "archive-example-30",
+        "year": 2026,
+        "date": "2026-06",
+        "type": "progress",
+        "title": {
+          "zh": "社区导览地图",
+          "chinese-traditional": "社区导览地图",
+          "en": "Community walk map"
+        },
+        "summary": {
+          "zh": "将路线、观察点和自制图示组织在静态页面。",
+          "chinese-traditional": "将路线、观察点和自制图示组织在静态页面。",
+          "en": "A worked example for community walk map."
+        },
+        "capabilityIds": [
+          "testing"
+        ],
+        "target": "projects.html#record-archive-example-30"
       }
     ]
   },

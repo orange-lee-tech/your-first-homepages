@@ -3,13 +3,13 @@
   "page": {
     "title": {
       "zh": "项目目录",
-      "chinese-traditional": "專案目錄",
+      "chinese-traditional": "项目目录",
       "en": "Projects"
     },
     "description": {
-      "zh": "探索虚构示例，了解档案组织方式。",
-      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
-      "en": "Explore how the fictional archive is organized."
+      "zh": "使用可直接替换的虚构记录，展示内容如何组织和交叉关联。",
+      "chinese-traditional": "使用可直接替换的虚构记录，展示内容如何组织和交叉关联。",
+      "en": "Fictional examples demonstrate how to arrange and connect content."
     }
   },
   "items": [
@@ -18,40 +18,167 @@
       "category": "engineering",
       "status": "active",
       "featured": true,
-      "updated": "2026-10",
+      "updated": "2024-01",
       "title": {
         "zh": "雨水花园观测仪",
-        "chinese-traditional": "雨水花園觀測儀",
+        "chinese-traditional": "雨水花园观测仪",
         "en": "Rain garden monitor"
       },
       "summary": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "采集雨后水位，并在同一坐标下比较三次观测。",
+        "chinese-traditional": "采集雨后水位，并在同一坐标下比较三次观测。",
+        "en": "A worked example for rain garden monitor."
       },
       "tags": [
-        "CSV",
-        "Sensors"
+        "档案示例",
+        "实践记录"
       ]
     },
     {
-      "id": "field-notes-kit",
+      "id": "archive-example-02",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-02",
+      "title": {
+        "zh": "窗边温湿度站",
+        "chinese-traditional": "窗边温湿度站",
+        "en": "Window weather station"
+      },
+      "summary": {
+        "zh": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+        "chinese-traditional": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+        "en": "A worked example for window weather station."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-03",
+      "category": "research",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-03",
+      "title": {
+        "zh": "步道雨水路径模型",
+        "chinese-traditional": "步道雨水路径模型",
+        "en": "Path drainage model"
+      },
+      "summary": {
+        "zh": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+        "chinese-traditional": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+        "en": "A worked example for path drainage model."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-04",
+      "category": "research",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-04",
+      "title": {
+        "zh": "光照采样方案比较",
+        "chinese-traditional": "光照采样方案比较",
+        "en": "Light sampling comparison"
+      },
+      "summary": {
+        "zh": "对比等间隔和事件触发两种采样策略。",
+        "chinese-traditional": "对比等间隔和事件触发两种采样策略。",
+        "en": "A worked example for light sampling comparison."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-26",
       "category": "software",
       "status": "active",
       "featured": false,
-      "updated": "2026-09",
+      "updated": "2026-02",
       "title": {
         "zh": "野外笔记工具",
-        "chinese-traditional": "野外筆記工具",
+        "chinese-traditional": "野外笔记工具",
         "en": "Field notes kit"
       },
       "summary": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "定义字段、自动汇总日志，并导出通用表格。",
+        "chinese-traditional": "定义字段、自动汇总日志，并导出通用表格。",
+        "en": "A worked example for field notes kit."
       },
       "tags": [
-        "Markdown"
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-27",
+      "category": "software",
+      "status": "active",
+      "featured": false,
+      "updated": "2026-03",
+      "title": {
+        "zh": "雨水数据图谱",
+        "chinese-traditional": "雨水数据图谱",
+        "en": "Rainwater visual atlas"
+      },
+      "summary": {
+        "zh": "从同一数据源输出时间图、对照表和摘要。",
+        "chinese-traditional": "从同一数据源输出时间图、对照表和摘要。",
+        "en": "A worked example for rainwater visual atlas."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-28",
+      "category": "software",
+      "status": "active",
+      "featured": false,
+      "updated": "2026-04",
+      "title": {
+        "zh": "工作坊物料清单",
+        "chinese-traditional": "工作坊物料清单",
+        "en": "Workshop inventory"
+      },
+      "summary": {
+        "zh": "为共享工具提供搜索、分类和领用演示。",
+        "chinese-traditional": "为共享工具提供搜索、分类和领用演示。",
+        "en": "A worked example for workshop inventory."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-30",
+      "category": "software",
+      "status": "active",
+      "featured": false,
+      "updated": "2026-06",
+      "title": {
+        "zh": "社区导览地图",
+        "chinese-traditional": "社区导览地图",
+        "en": "Community walk map"
+      },
+      "summary": {
+        "zh": "将路线、观察点和自制图示组织在静态页面。",
+        "chinese-traditional": "将路线、观察点和自制图示组织在静态页面。",
+        "en": "A worked example for community walk map."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
       ]
     }
   ]

@@ -11,9 +11,9 @@
   const COPY = {
     zh: {
       engineeringTitle: '工程、专利与能源成果',
-      engineeringDescription: '本科履历中的工程项目、专利、能源竞赛与优秀营员证据。',
+      engineeringDescription: '从观测图、原型测试到交付记录的虚构工程样例。',
       achievementTitle: '竞赛、学习与公益成果',
-      achievementDescription: '数学建模、英语与学习成果，以及公益服务和体育成长证据。'
+      achievementDescription: '学习方法、协作活动和社区实践的虚构展示资料。'
     },
     'chinese-traditional': {
       engineeringTitle: '工程、專利與能源成果',
@@ -29,8 +29,6 @@
     }
   };
 
-  const ENGINEERING_RECORDS = new Set(['rain-garden-monitor']);
-  const ACHIEVEMENT_RECORDS = new Set(['field-note-study']);
 
   function uniqueMedia(records, predicate) {
     const seen = new Set();
@@ -200,11 +198,8 @@
     const records = (await response.json()).items || [];
     const copy = COPY[language()] || COPY.zh;
 
-    const engineeringItems = uniqueMedia(records, (record, media) =>
-      ENGINEERING_RECORDS.has(record.id) ||
-      (record.id === 'imp-winter-camp' && String(media.path || '').includes('outstanding-camper'))
-    );
-    const achievementItems = uniqueMedia(records, (record) => ACHIEVEMENT_RECORDS.has(record.id));
+    const engineeringItems = uniqueMedia(records, (_record, media) => media.stream === 'engineering');
+    const achievementItems = uniqueMedia(records, (_record, media) => media.stream === 'achievement');
     const collections = [
       { id: 'engineering-evidence', title: copy.engineeringTitle, description: copy.engineeringDescription, items: engineeringItems },
       { id: 'achievement-evidence', title: copy.achievementTitle, description: copy.achievementDescription, items: achievementItems }

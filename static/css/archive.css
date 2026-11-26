@@ -1395,3 +1395,28 @@ body.is-paper-chapter .archive-language button:hover,
 body.is-paper-chapter .archive-language button.is-active { background: rgba(29, 95, 122, .09); }
 body.is-paper-chapter .rail-line { background: rgba(29, 95, 122, .14); }
 body.is-paper-chapter .rail-line span { background: var(--paper-link); }
+
+/* Shared editorial treatment for the identity and radar cards. */
+.profile-screen .instrument-card {
+  background-image: radial-gradient(ellipse at 100% 0, rgba(84, 130, 113, .18), transparent 58%);
+}
+.profile-screen .instrument-topline { padding-bottom: .7rem; border-bottom: 1px solid rgba(159, 177, 169, .22); }
+.profile-screen .profile-display-name { letter-spacing: .055em; }
+@media (prefers-reduced-motion: reduce) {
+  .profile-screen .instrument-card { transition: none; }
+}
+
+.profile-screen .identity-card {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+.profile-screen .identity-card::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-radial-gradient(ellipse at 110% 115%, transparent 0 19px, rgba(131, 168, 151, .17) 20px 21px, transparent 22px 34px);
+  mask-image: linear-gradient(135deg, transparent 34%, black 94%);
+}

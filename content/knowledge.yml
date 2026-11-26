@@ -1,39 +1,127 @@
 {
   "version": 1,
   "page": {
-    "kind": "knowledge",
     "title": {
       "zh": "知识库",
-      "chinese-traditional": "知識庫",
-      "en": "Knowledge base"
+      "chinese-traditional": "知识库",
+      "en": "Knowledge"
     },
     "description": {
-      "zh": "探索虚构示例，了解档案组织方式。",
-      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
-      "en": "Explore how the fictional archive is organized."
+      "zh": "使用可直接替换的虚构记录，展示内容如何组织和交叉关联。",
+      "chinese-traditional": "使用可直接替换的虚构记录，展示内容如何组织和交叉关联。",
+      "en": "Fictional examples demonstrate how to arrange and connect content."
     },
+    "kind": "knowledge",
     "eyebrow": {
-      "zh": "观察与研究",
-      "chinese-traditional": "觀察與研究",
-      "en": "Field research"
+      "zh": "知识库",
+      "chinese-traditional": "知识库",
+      "en": "Knowledge"
     }
   },
   "items": [
     {
-      "id": "recording-basics",
+      "id": "archive-example-08",
       "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-08",
       "title": {
-        "zh": "观察记录方法",
-        "chinese-traditional": "觀察記錄方法",
-        "en": "Observation notes"
+        "zh": "数据可视化学习笔记",
+        "chinese-traditional": "数据可视化学习笔记",
+        "en": "Data visualization notes"
       },
       "summary": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "从坐标轴、图例和量纲入手，重画一张难读的图。",
+        "chinese-traditional": "从坐标轴、图例和量纲入手，重画一张难读的图。",
+        "en": "A worked example for data visualization notes."
       },
       "tags": [
-        "Notes"
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-10",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-10",
+      "title": {
+        "zh": "传感器入门练习",
+        "chinese-traditional": "传感器入门练习",
+        "en": "Getting started with sensors"
+      },
+      "summary": {
+        "zh": "对照传感器规格和实测读数，写出接线检查表。",
+        "chinese-traditional": "对照传感器规格和实测读数，写出接线检查表。",
+        "en": "A worked example for getting started with sensors."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-11",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2024-11",
+      "title": {
+        "zh": "开放数据阅读小组",
+        "chinese-traditional": "开放数据阅读小组",
+        "en": "Open data reading group"
+      },
+      "summary": {
+        "zh": "每周复盘一份公开数据，记录字段与缺失值。",
+        "chinese-traditional": "每周复盘一份公开数据，记录字段与缺失值。",
+        "en": "A worked example for open data reading group."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-14",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2025-02",
+      "title": {
+        "zh": "观测日志交接",
+        "chinese-traditional": "观测日志交接",
+        "en": "Field log handoff"
+      },
+      "summary": {
+        "zh": "和下一组核对可复查、可重复的记录方式。",
+        "chinese-traditional": "和下一组核对可复查、可重复的记录方式。",
+        "en": "A worked example for field log handoff."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
+      ]
+    },
+    {
+      "id": "archive-example-32",
+      "category": "engineering",
+      "status": "active",
+      "featured": false,
+      "updated": "2026-08",
+      "title": {
+        "zh": "数据整理训练",
+        "chinese-traditional": "数据整理训练",
+        "en": "Data cleaning exercise"
+      },
+      "summary": {
+        "zh": "验证缺失值、重复行和单位归一化处理。",
+        "chinese-traditional": "验证缺失值、重复行和单位归一化处理。",
+        "en": "A worked example for data cleaning exercise."
+      },
+      "tags": [
+        "档案示例",
+        "实践记录"
       ]
     }
   ]

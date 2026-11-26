@@ -3,18 +3,64 @@
   "page-top-title": "林嶼",
   "posts": [
     {
+      "title": "複盤一次採樣失誤",
+      "date": "2026-10-23",
+      "file": "2026-10-23-sample-review.md"
+    },
+    {
+      "title": "社區步道怎麼畫",
+      "date": "2026-10-21",
+      "file": "2026-10-21-path-map.md"
+    },
+    {
+      "title": "一張圖的閱讀順序",
+      "date": "2026-10-19",
+      "file": "2026-10-19-graphic-reading.md"
+    },
+    {
+      "title": "把實驗交給下一組",
+      "date": "2026-10-17",
+      "file": "2026-10-17-lab-handoff.md"
+    },
+    {
+      "title": "一隻觀測箱的內部結構",
+      "date": "2026-10-15",
+      "file": "2026-10-15-field-kit.md"
+    },
+    {
       "title": "從空白到第一張觀測圖",
       "date": "2026-10-12",
       "file": "2026-10-12-field-note.md"
     }
   ],
   "show-images": [
+    "field-01.svg",
+    "field-02.svg",
+    "field-03.svg",
+    "field-04.svg",
+    "field-05.svg",
+    "field-06.svg",
+    "field-07.svg",
     "field-study.svg"
   ],
   "person-images": [
+    "field-01.svg",
+    "field-02.svg",
+    "field-03.svg",
+    "field-04.svg",
+    "field-05.svg",
+    "field-06.svg",
+    "field-07.svg",
     "workspace.svg"
   ],
   "design-images": [
+    "field-01.svg",
+    "field-02.svg",
+    "field-03.svg",
+    "field-04.svg",
+    "field-05.svg",
+    "field-06.svg",
+    "field-07.svg",
     "project-board.svg"
   ]
 }

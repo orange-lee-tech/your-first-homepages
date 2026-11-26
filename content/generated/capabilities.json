@@ -6,31 +6,35 @@
       "chinese-traditional": "能力與證據",
       "en": "Capabilities"
     },
-    "description": {
-      "zh": "探索虚构示例，了解档案组织方式。",
-      "chinese-traditional": "探索虛構示例，了解檔案組織方式。",
-      "en": "Explore how the fictional archive is organized."
-    },
     "eyebrow": {
-      "zh": "工程实践",
-      "chinese-traditional": "工程實踐",
-      "en": "Engineering"
+      "zh": "能力档案",
+      "chinese-traditional": "能力档案",
+      "en": "Capability archive"
+    },
+    "description": {
+      "zh": "每项实践的过程、方法与相关证据。",
+      "chinese-traditional": "每项实践的过程、方法与相关证据。",
+      "en": "Trace each capability to practical work."
     }
   },
   "items": [
     {
       "id": "engineering",
       "title": {
-        "zh": "工程实践",
-        "chinese-traditional": "工程實踐",
-        "en": "Engineering"
+        "zh": "原型与工程",
+        "chinese-traditional": "原型与工程",
+        "en": "Prototyping"
       },
       "definition": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "在原型与工程中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在原型与工程中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break prototyping work into verifiable inputs, steps and outcomes."
       },
       "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
         {
           "year": 2026,
           "level": 3,
@@ -39,16 +43,33 @@
       ],
       "tools": [
         "Markdown",
-        "CSV"
+        "调研笔记",
+        "复盘清单"
       ],
       "evidence": [
         {
           "text": {
-            "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-            "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-            "en": "Recorded water levels after rainfall and compared readings in a chart."
+            "zh": "采集雨后水位，并在同一坐标下比较三次观测。",
+            "chinese-traditional": "采集雨后水位，并在同一坐标下比较三次观测。",
+            "en": "A worked example for rain garden monitor."
           },
           "target": "projects.html#record-rain-garden-monitor"
+        },
+        {
+          "text": {
+            "zh": "把植物和观测点编成一页导览图。",
+            "chinese-traditional": "把植物和观测点编成一页导览图。",
+            "en": "A worked example for community garden introduction."
+          },
+          "target": "projects.html#record-archive-example-12"
+        },
+        {
+          "text": {
+            "zh": "依据反馈调整图片顺序、文字长度和展示高度。",
+            "chinese-traditional": "依据反馈调整图片顺序、文字长度和展示高度。",
+            "en": "A worked example for cross-team exhibition review."
+          },
+          "target": "capabilities.html#record-archive-example-23"
         }
       ]
     },
@@ -56,67 +77,549 @@
       "id": "research",
       "title": {
         "zh": "观察与研究",
-        "chinese-traditional": "觀察與研究",
-        "en": "Field research"
+        "chinese-traditional": "观察与研究",
+        "en": "Research"
       },
       "definition": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "在观察与研究中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在观察与研究中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break research work into verifiable inputs, steps and outcomes."
       },
       "levels": [
         {
+          "year": 2024,
+          "level": 2
+        },
+        {
           "year": 2026,
-          "level": 3,
-          "primary": true
+          "level": 4,
+          "primary": false
         }
       ],
       "tools": [
         "Markdown",
-        "CSV"
+        "调研笔记",
+        "复盘清单"
       ],
       "evidence": [
         {
           "text": {
-            "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-            "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-            "en": "Recorded water levels after rainfall and compared readings in a chart."
+            "zh": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+            "chinese-traditional": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+            "en": "A worked example for window weather station."
           },
-          "target": "projects.html#record-rain-garden-monitor"
+          "target": "projects.html#record-archive-example-02"
+        },
+        {
+          "text": {
+            "zh": "给工具、耗材和数据文件建立一致的编号。",
+            "chinese-traditional": "给工具、耗材和数据文件建立一致的编号。",
+            "en": "A worked example for lab material inventory."
+          },
+          "target": "projects.html#record-archive-example-13"
+        },
+        {
+          "text": {
+            "zh": "用一页案例说明怎样保存可以重用的笔记。",
+            "chinese-traditional": "用一页案例说明怎样保存可以重用的笔记。",
+            "en": "A worked example for learning methods meetup."
+          },
+          "target": "capabilities.html#record-archive-example-24"
         }
       ]
     },
     {
       "id": "collaboration",
       "title": {
-        "zh": "协作交付",
-        "chinese-traditional": "協作交付",
+        "zh": "团队协作",
+        "chinese-traditional": "团队协作",
         "en": "Collaboration"
       },
       "definition": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "在团队协作中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在团队协作中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break collaboration work into verifiable inputs, steps and outcomes."
       },
       "levels": [
         {
+          "year": 2024,
+          "level": 2
+        },
+        {
           "year": 2026,
-          "level": 3,
-          "primary": true
+          "level": 5,
+          "primary": false
         }
       ],
       "tools": [
         "Markdown",
-        "CSV"
+        "调研笔记",
+        "复盘清单"
       ],
       "evidence": [
         {
           "text": {
-            "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-            "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-            "en": "Recorded water levels after rainfall and compared readings in a chart."
+            "zh": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+            "chinese-traditional": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+            "en": "A worked example for path drainage model."
           },
-          "target": "projects.html#record-rain-garden-monitor"
+          "target": "projects.html#record-archive-example-03"
+        },
+        {
+          "text": {
+            "zh": "和下一组核对可复查、可重复的记录方式。",
+            "chinese-traditional": "和下一组核对可复查、可重复的记录方式。",
+            "en": "A worked example for field log handoff."
+          },
+          "target": "projects.html#record-archive-example-14"
+        },
+        {
+          "text": {
+            "zh": "按清单完成样品编号、原始数据与图表的相互校验。",
+            "chinese-traditional": "按清单完成样品编号、原始数据与图表的相互校验。",
+            "en": "A worked example for experiment logging practice."
+          },
+          "target": "capabilities.html#record-archive-example-25"
+        }
+      ]
+    },
+    {
+      "id": "analysis",
+      "title": {
+        "zh": "数据分析",
+        "chinese-traditional": "数据分析",
+        "en": "Data analysis"
+      },
+      "definition": {
+        "zh": "在数据分析中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在数据分析中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break data analysis work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 3,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "对比等间隔和事件触发两种采样策略。",
+            "chinese-traditional": "对比等间隔和事件触发两种采样策略。",
+            "en": "A worked example for light sampling comparison."
+          },
+          "target": "projects.html#record-archive-example-04"
+        },
+        {
+          "text": {
+            "zh": "从动线、展签与安装清单三方面准备观测展。",
+            "chinese-traditional": "从动线、展签与安装清单三方面准备观测展。",
+            "en": "A worked example for workshop pop-up exhibition."
+          },
+          "target": "projects.html#record-archive-example-15"
+        },
+        {
+          "text": {
+            "zh": "定义字段、自动汇总日志，并导出通用表格。",
+            "chinese-traditional": "定义字段、自动汇总日志，并导出通用表格。",
+            "en": "A worked example for field notes kit."
+          },
+          "target": "projects.html#record-archive-example-26"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "title": {
+        "zh": "信息设计",
+        "chinese-traditional": "信息设计",
+        "en": "Information design"
+      },
+      "definition": {
+        "zh": "在信息设计中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在信息设计中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break information design work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 4,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "控制样品尺寸，记录不同纸材的吸水速度。",
+            "chinese-traditional": "控制样品尺寸，记录不同纸材的吸水速度。",
+            "en": "A worked example for recycled paper absorption test."
+          },
+          "target": "projects.html#record-archive-example-05"
+        },
+        {
+          "text": {
+            "zh": "以固定路线与时点收集可对比的记录。",
+            "chinese-traditional": "以固定路线与时点收集可对比的记录。",
+            "en": "A worked example for riverside path observation."
+          },
+          "target": "projects.html#record-archive-example-16"
+        },
+        {
+          "text": {
+            "zh": "从同一数据源输出时间图、对照表和摘要。",
+            "chinese-traditional": "从同一数据源输出时间图、对照表和摘要。",
+            "en": "A worked example for rainwater visual atlas."
+          },
+          "target": "projects.html#record-archive-example-27"
+        }
+      ]
+    },
+    {
+      "id": "documentation",
+      "title": {
+        "zh": "记录与写作",
+        "chinese-traditional": "记录与写作",
+        "en": "Documentation"
+      },
+      "definition": {
+        "zh": "在记录与写作中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在记录与写作中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break documentation work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 5,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "记录三种地表在同一次降雨后的干燥过程。",
+            "chinese-traditional": "记录三种地表在同一次降雨后的干燥过程。",
+            "en": "A worked example for soil after rainfall."
+          },
+          "target": "learning.html#record-field-note-study"
+        },
+        {
+          "text": {
+            "zh": "把定位问题、备件检查和修复记录做成指引。",
+            "chinese-traditional": "把定位问题、备件检查和修复记录做成指引。",
+            "en": "A worked example for repair workshop."
+          },
+          "target": "projects.html#record-archive-example-17"
+        },
+        {
+          "text": {
+            "zh": "为共享工具提供搜索、分类和领用演示。",
+            "chinese-traditional": "为共享工具提供搜索、分类和领用演示。",
+            "en": "A worked example for workshop inventory."
+          },
+          "target": "projects.html#record-archive-example-28"
+        }
+      ]
+    },
+    {
+      "id": "delivery",
+      "title": {
+        "zh": "工程交付",
+        "chinese-traditional": "工程交付",
+        "en": "Delivery"
+      },
+      "definition": {
+        "zh": "在工程交付中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在工程交付中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break delivery work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 3,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "把温度读数和步行路线配对，整理观察限制。",
+            "chinese-traditional": "把温度读数和步行路线配对，整理观察限制。",
+            "en": "A worked example for shade and thermal comfort."
+          },
+          "target": "learning.html#record-archive-example-07"
+        },
+        {
+          "text": {
+            "zh": "设计一条以公共植物、图书角和工作坊为节点的路线。",
+            "chinese-traditional": "设计一条以公共植物、图书角和工作坊为节点的路线。",
+            "en": "A worked example for weekend community walk."
+          },
+          "target": "projects.html#record-archive-example-18"
+        },
+        {
+          "text": {
+            "zh": "让 Markdown 内容自动生成项目卡片和目录。",
+            "chinese-traditional": "让 Markdown 内容自动生成项目卡片和目录。",
+            "en": "A worked example for project archive generator."
+          },
+          "target": "projects.html#record-archive-example-29"
+        }
+      ]
+    },
+    {
+      "id": "testing",
+      "title": {
+        "zh": "验证与测试",
+        "chinese-traditional": "验证与测试",
+        "en": "Testing"
+      },
+      "definition": {
+        "zh": "在验证与测试中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在验证与测试中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break testing work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 4,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "从坐标轴、图例和量纲入手，重画一张难读的图。",
+            "chinese-traditional": "从坐标轴、图例和量纲入手，重画一张难读的图。",
+            "en": "A worked example for data visualization notes."
+          },
+          "target": "learning.html#record-archive-example-08"
+        },
+        {
+          "text": {
+            "zh": "更新书架目录，整理借放流程与提示标识。",
+            "chinese-traditional": "更新书架目录，整理借放流程与提示标识。",
+            "en": "A worked example for reading corner upkeep."
+          },
+          "target": "projects.html#record-archive-example-19"
+        },
+        {
+          "text": {
+            "zh": "将路线、观察点和自制图示组织在静态页面。",
+            "chinese-traditional": "将路线、观察点和自制图示组织在静态页面。",
+            "en": "A worked example for community walk map."
+          },
+          "target": "projects.html#record-archive-example-30"
+        }
+      ]
+    },
+    {
+      "id": "visualization",
+      "title": {
+        "zh": "数据可视化",
+        "chinese-traditional": "数据可视化",
+        "en": "Visualization"
+      },
+      "definition": {
+        "zh": "在数据可视化中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在数据可视化中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break visualization work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 5,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "记录志愿者怎样把复杂流程拆成清楚的教学任务。",
+            "chinese-traditional": "记录志愿者怎样把复杂流程拆成清楚的教学任务。",
+            "en": "A worked example for community workshop observation."
+          },
+          "target": "learning.html#record-archive-example-09"
+        },
+        {
+          "text": {
+            "zh": "用清楚的图例展示每日记录和缺测情况。",
+            "chinese-traditional": "用清楚的图例展示每日记录和缺测情况。",
+            "en": "A worked example for community weather board."
+          },
+          "target": "projects.html#record-archive-example-20"
+        },
+        {
+          "text": {
+            "zh": "并列呈现重复读数、异常记录和解释边界。",
+            "chinese-traditional": "并列呈现重复读数、异常记录和解释边界。",
+            "en": "A worked example for field sampling review."
+          },
+          "target": "projects.html#record-archive-example-31"
+        }
+      ]
+    },
+    {
+      "id": "planning",
+      "title": {
+        "zh": "项目规划",
+        "chinese-traditional": "项目规划",
+        "en": "Planning"
+      },
+      "definition": {
+        "zh": "在项目规划中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在项目规划中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break planning work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 3,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "对照传感器规格和实测读数，写出接线检查表。",
+            "chinese-traditional": "对照传感器规格和实测读数，写出接线检查表。",
+            "en": "A worked example for getting started with sensors."
+          },
+          "target": "learning.html#record-archive-example-10"
+        },
+        {
+          "text": {
+            "zh": "展示从草图、原型到现场使用的过程。",
+            "chinese-traditional": "展示从草图、原型到现场使用的过程。",
+            "en": "A worked example for observation design showcase."
+          },
+          "target": "capabilities.html#record-archive-example-21"
+        },
+        {
+          "text": {
+            "zh": "验证缺失值、重复行和单位归一化处理。",
+            "chinese-traditional": "验证缺失值、重复行和单位归一化处理。",
+            "en": "A worked example for data cleaning exercise."
+          },
+          "target": "capabilities.html#record-archive-example-32"
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": {
+        "zh": "公共实践",
+        "chinese-traditional": "公共实践",
+        "en": "Community work"
+      },
+      "definition": {
+        "zh": "在公共实践中把任务拆到可以检查的输入、过程和结果。",
+        "chinese-traditional": "在公共实践中把任务拆到可以检查的输入、过程和结果。",
+        "en": "Break community work work into verifiable inputs, steps and outcomes."
+      },
+      "levels": [
+        {
+          "year": 2024,
+          "level": 2
+        },
+        {
+          "year": 2026,
+          "level": 4,
+          "primary": false
+        }
+      ],
+      "tools": [
+        "Markdown",
+        "调研笔记",
+        "复盘清单"
+      ],
+      "evidence": [
+        {
+          "text": {
+            "zh": "每周复盘一份公开数据，记录字段与缺失值。",
+            "chinese-traditional": "每周复盘一份公开数据，记录字段与缺失值。",
+            "en": "A worked example for open data reading group."
+          },
+          "target": "learning.html#record-archive-example-11"
+        },
+        {
+          "text": {
+            "zh": "收集读图时间与误读点，改写容易歧义的标题和标签。",
+            "chinese-traditional": "收集读图时间与误读点，改写容易歧义的标题和标签。",
+            "en": "A worked example for infographic critique."
+          },
+          "target": "capabilities.html#record-archive-example-22"
+        },
+        {
+          "text": {
+            "zh": "用演示数据验收、归档并整理使用说明。",
+            "chinese-traditional": "用演示数据验收、归档并整理使用说明。",
+            "en": "A worked example for observation toolkit delivery."
+          },
+          "target": "projects.html#record-archive-example-33"
         }
       ]
     }

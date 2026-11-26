@@ -22,49 +22,53 @@
         "capabilities"
       ],
       "size": "extended",
-      "featured": true,
-      "timelineDate": "2026-10",
+      "timelineDate": "2024-01",
       "timelineType": "milestone",
       "title": {
         "zh": "雨水花园观测仪",
-        "chinese-traditional": "雨水花園觀測儀",
+        "chinese-traditional": "雨水花园观测仪",
         "en": "Rain garden monitor"
       },
-      "period": "2026-10",
+      "period": "2024-01",
       "role": {
-        "zh": "项目记录者",
-        "chinese-traditional": "專案記錄者",
-        "en": "Project recorder"
+        "zh": "原型设计与验证",
+        "chinese-traditional": "原型设计与验证",
+        "en": "Project contributor"
       },
       "summary": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "采集雨后水位，并在同一坐标下比较三次观测。",
+        "chinese-traditional": "采集雨后水位，并在同一坐标下比较三次观测。",
+        "en": "A worked example for rain garden monitor."
       },
       "context": {
-        "zh": "为工作坊制作可复验的小实验。",
-        "chinese-traditional": "為工作坊製作可複驗的小實驗。",
-        "en": "Built a repeatable workshop experiment."
+        "zh": "演示任务「雨水花园观测仪」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「雨水花园观测仪」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with rain garden monitor."
       },
       "actions": [
         {
-          "zh": "整理观察尺度和记录表。",
-          "chinese-traditional": "整理觀察尺度和紀錄表。",
-          "en": "Documented measurement units and the log."
+          "zh": "先记录雨水花园观测仪要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录雨水花园观测仪要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
         }
       ],
       "outcomes": [
         {
-          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-          "en": "Recorded water levels after rainfall and compared readings in a chart."
+          "zh": "形成一份雨水花园观测仪演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份雨水花园观测仪演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
         }
       ],
       "tags": [
         {
-          "zh": "工程实践",
-          "chinese-traditional": "工程實踐",
-          "en": "Engineering"
+          "zh": "原型与工程",
+          "chinese-traditional": "原型与工程",
+          "en": "Prototyping"
         }
       ],
       "capabilities": [
@@ -73,17 +77,313 @@
       "target": "projects.html#record-rain-garden-monitor",
       "media": [
         {
-          "path": "static/assets/show/field-study.svg",
+          "path": "static/assets/evidence/engineering/field-01.svg",
           "alt": {
-            "zh": "演示观测图",
-            "chinese-traditional": "演示觀測圖",
-            "en": "Sample chart"
+            "zh": "雨水花园观测仪演示资料",
+            "chinese-traditional": "雨水花园观测仪演示资料",
+            "en": "Rain garden monitor demonstration"
           },
-          "stream": "show",
+          "stream": "engineering",
           "featured": true
         }
       ],
       "relatedPost": "2026-10-12-field-note.md"
+    },
+    {
+      "id": "archive-example-02",
+      "kind": "engineering",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2024-02",
+      "timelineType": "progress",
+      "title": {
+        "zh": "窗边温湿度站",
+        "chinese-traditional": "窗边温湿度站",
+        "en": "Window weather station"
+      },
+      "period": "2024-02",
+      "role": {
+        "zh": "原型设计与验证",
+        "chinese-traditional": "原型设计与验证",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+        "chinese-traditional": "制作记录温度与湿度的小型装置，比较通风前后的变化。",
+        "en": "A worked example for window weather station."
+      },
+      "context": {
+        "zh": "演示任务「窗边温湿度站」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「窗边温湿度站」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with window weather station."
+      },
+      "actions": [
+        {
+          "zh": "先记录窗边温湿度站要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录窗边温湿度站要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份窗边温湿度站演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份窗边温湿度站演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "观察与研究",
+          "chinese-traditional": "观察与研究",
+          "en": "Research"
+        }
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "target": "projects.html#record-archive-example-02",
+      "media": [
+        {
+          "path": "static/assets/evidence/engineering/field-02.svg",
+          "alt": {
+            "zh": "窗边温湿度站演示资料",
+            "chinese-traditional": "窗边温湿度站演示资料",
+            "en": "Window weather station demonstration"
+          },
+          "stream": "engineering",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-03",
+      "kind": "modeling",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2024-03",
+      "timelineType": "progress",
+      "title": {
+        "zh": "步道雨水路径模型",
+        "chinese-traditional": "步道雨水路径模型",
+        "en": "Path drainage model"
+      },
+      "period": "2024-03",
+      "role": {
+        "zh": "数据整理与模型验证",
+        "chinese-traditional": "数据整理与模型验证",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+        "chinese-traditional": "把积水点标在场地图上，检验改动坡度后的排水路径。",
+        "en": "A worked example for path drainage model."
+      },
+      "context": {
+        "zh": "演示任务「步道雨水路径模型」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「步道雨水路径模型」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with path drainage model."
+      },
+      "actions": [
+        {
+          "zh": "先记录步道雨水路径模型要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录步道雨水路径模型要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份步道雨水路径模型演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份步道雨水路径模型演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "团队协作",
+          "chinese-traditional": "团队协作",
+          "en": "Collaboration"
+        }
+      ],
+      "capabilities": [
+        "collaboration"
+      ],
+      "target": "projects.html#record-archive-example-03",
+      "media": [
+        {
+          "path": "static/assets/evidence/engineering/field-03.svg",
+          "alt": {
+            "zh": "步道雨水路径模型演示资料",
+            "chinese-traditional": "步道雨水路径模型演示资料",
+            "en": "Path drainage model demonstration"
+          },
+          "stream": "engineering",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-04",
+      "kind": "modeling",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2024-04",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "光照采样方案比较",
+        "chinese-traditional": "光照采样方案比较",
+        "en": "Light sampling comparison"
+      },
+      "period": "2024-04",
+      "role": {
+        "zh": "数据整理与模型验证",
+        "chinese-traditional": "数据整理与模型验证",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "对比等间隔和事件触发两种采样策略。",
+        "chinese-traditional": "对比等间隔和事件触发两种采样策略。",
+        "en": "A worked example for light sampling comparison."
+      },
+      "context": {
+        "zh": "演示任务「光照采样方案比较」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「光照采样方案比较」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with light sampling comparison."
+      },
+      "actions": [
+        {
+          "zh": "先记录光照采样方案比较要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录光照采样方案比较要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份光照采样方案比较演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份光照采样方案比较演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "数据分析",
+          "chinese-traditional": "数据分析",
+          "en": "Data analysis"
+        }
+      ],
+      "capabilities": [
+        "analysis"
+      ],
+      "target": "projects.html#record-archive-example-04",
+      "media": [
+        {
+          "path": "static/assets/evidence/engineering/field-04.svg",
+          "alt": {
+            "zh": "光照采样方案比较演示资料",
+            "chinese-traditional": "光照采样方案比较演示资料",
+            "en": "Light sampling comparison demonstration"
+          },
+          "stream": "engineering",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-05",
+      "kind": "modeling",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2024-05",
+      "timelineType": "progress",
+      "title": {
+        "zh": "再生纸吸水测试",
+        "chinese-traditional": "再生纸吸水测试",
+        "en": "Recycled paper absorption test"
+      },
+      "period": "2024-05",
+      "role": {
+        "zh": "数据整理与模型验证",
+        "chinese-traditional": "数据整理与模型验证",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "控制样品尺寸，记录不同纸材的吸水速度。",
+        "chinese-traditional": "控制样品尺寸，记录不同纸材的吸水速度。",
+        "en": "A worked example for recycled paper absorption test."
+      },
+      "context": {
+        "zh": "演示任务「再生纸吸水测试」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「再生纸吸水测试」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with recycled paper absorption test."
+      },
+      "actions": [
+        {
+          "zh": "先记录再生纸吸水测试要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录再生纸吸水测试要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份再生纸吸水测试演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份再生纸吸水测试演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "信息设计",
+          "chinese-traditional": "信息设计",
+          "en": "Information design"
+        }
+      ],
+      "capabilities": [
+        "design"
+      ],
+      "target": "projects.html#record-archive-example-05",
+      "media": [
+        {
+          "path": "static/assets/evidence/engineering/field-05.svg",
+          "alt": {
+            "zh": "再生纸吸水测试演示资料",
+            "chinese-traditional": "再生纸吸水测试演示资料",
+            "en": "Recycled paper absorption test demonstration"
+          },
+          "stream": "engineering",
+          "featured": true
+        }
+      ]
     },
     {
       "id": "field-note-study",
@@ -93,68 +393,2024 @@
         "capabilities"
       ],
       "size": "extended",
-      "featured": true,
-      "timelineDate": "2025-05",
+      "timelineDate": "2024-06",
       "timelineType": "progress",
       "title": {
         "zh": "雨后土壤观察",
-        "chinese-traditional": "雨後土壤觀察",
+        "chinese-traditional": "雨后土壤观察",
         "en": "Soil after rainfall"
       },
-      "period": "2025-05",
+      "period": "2024-06",
       "role": {
-        "zh": "项目记录者",
-        "chinese-traditional": "專案記錄者",
-        "en": "Project recorder"
+        "zh": "观测记录与分析",
+        "chinese-traditional": "观测记录与分析",
+        "en": "Project contributor"
       },
       "summary": {
-        "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-        "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-        "en": "Recorded water levels after rainfall and compared readings in a chart."
+        "zh": "记录三种地表在同一次降雨后的干燥过程。",
+        "chinese-traditional": "记录三种地表在同一次降雨后的干燥过程。",
+        "en": "A worked example for soil after rainfall."
       },
       "context": {
-        "zh": "为工作坊制作可复验的小实验。",
-        "chinese-traditional": "為工作坊製作可複驗的小實驗。",
-        "en": "Built a repeatable workshop experiment."
+        "zh": "演示任务「雨后土壤观察」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「雨后土壤观察」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with soil after rainfall."
       },
       "actions": [
         {
-          "zh": "整理观察尺度和记录表。",
-          "chinese-traditional": "整理觀察尺度和紀錄表。",
-          "en": "Documented measurement units and the log."
+          "zh": "先记录雨后土壤观察要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录雨后土壤观察要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
         }
       ],
       "outcomes": [
         {
-          "zh": "记录花园雨后的水位变化，用图表表达读数差异。",
-          "chinese-traditional": "記錄花園雨後的水位變化，用圖表表達讀數差異。",
-          "en": "Recorded water levels after rainfall and compared readings in a chart."
+          "zh": "形成一份雨后土壤观察演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份雨后土壤观察演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
         }
       ],
       "tags": [
         {
-          "zh": "工程实践",
-          "chinese-traditional": "工程實踐",
-          "en": "Engineering"
+          "zh": "记录与写作",
+          "chinese-traditional": "记录与写作",
+          "en": "Documentation"
+        }
+      ],
+      "capabilities": [
+        "documentation"
+      ],
+      "target": "learning.html#record-field-note-study",
+      "media": [
+        {
+          "path": "static/assets/evidence/engineering/field-06.svg",
+          "alt": {
+            "zh": "雨后土壤观察演示资料",
+            "chinese-traditional": "雨后土壤观察演示资料",
+            "en": "Soil after rainfall demonstration"
+          },
+          "stream": "engineering",
+          "featured": true
+        }
+      ],
+      "relatedPost": "2026-10-12-field-note.md"
+    },
+    {
+      "id": "archive-example-07",
+      "kind": "research",
+      "pages": [
+        "learning",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2024-07",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "树荫与热舒适",
+        "chinese-traditional": "树荫与热舒适",
+        "en": "Shade and thermal comfort"
+      },
+      "period": "2024-07",
+      "role": {
+        "zh": "观测记录与分析",
+        "chinese-traditional": "观测记录与分析",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "把温度读数和步行路线配对，整理观察限制。",
+        "chinese-traditional": "把温度读数和步行路线配对，整理观察限制。",
+        "en": "A worked example for shade and thermal comfort."
+      },
+      "context": {
+        "zh": "演示任务「树荫与热舒适」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「树荫与热舒适」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with shade and thermal comfort."
+      },
+      "actions": [
+        {
+          "zh": "先记录树荫与热舒适要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录树荫与热舒适要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份树荫与热舒适演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份树荫与热舒适演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "工程交付",
+          "chinese-traditional": "工程交付",
+          "en": "Delivery"
+        }
+      ],
+      "capabilities": [
+        "delivery"
+      ],
+      "target": "learning.html#record-archive-example-07",
+      "media": [
+        {
+          "path": "static/assets/evidence/engineering/field-07.svg",
+          "alt": {
+            "zh": "树荫与热舒适演示资料",
+            "chinese-traditional": "树荫与热舒适演示资料",
+            "en": "Shade and thermal comfort demonstration"
+          },
+          "stream": "engineering",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-08",
+      "kind": "education",
+      "pages": [
+        "learning",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2024-08",
+      "timelineType": "progress",
+      "title": {
+        "zh": "数据可视化学习笔记",
+        "chinese-traditional": "数据可视化学习笔记",
+        "en": "Data visualization notes"
+      },
+      "period": "2024-08",
+      "role": {
+        "zh": "学习记录整理",
+        "chinese-traditional": "学习记录整理",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "从坐标轴、图例和量纲入手，重画一张难读的图。",
+        "chinese-traditional": "从坐标轴、图例和量纲入手，重画一张难读的图。",
+        "en": "A worked example for data visualization notes."
+      },
+      "context": {
+        "zh": "演示任务「数据可视化学习笔记」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「数据可视化学习笔记」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with data visualization notes."
+      },
+      "actions": [
+        {
+          "zh": "先记录数据可视化学习笔记要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录数据可视化学习笔记要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份数据可视化学习笔记演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份数据可视化学习笔记演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "验证与测试",
+          "chinese-traditional": "验证与测试",
+          "en": "Testing"
+        }
+      ],
+      "capabilities": [
+        "testing"
+      ],
+      "target": "learning.html#record-archive-example-08",
+      "media": [
+        {
+          "path": "static/assets/person/field-01.svg",
+          "alt": {
+            "zh": "数据可视化学习笔记演示资料",
+            "chinese-traditional": "数据可视化学习笔记演示资料",
+            "en": "Data visualization notes demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-09",
+      "kind": "education",
+      "pages": [
+        "learning",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2024-09",
+      "timelineType": "progress",
+      "title": {
+        "zh": "社区工作坊观摩",
+        "chinese-traditional": "社区工作坊观摩",
+        "en": "Community workshop observation"
+      },
+      "period": "2024-09",
+      "role": {
+        "zh": "学习记录整理",
+        "chinese-traditional": "学习记录整理",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "记录志愿者怎样把复杂流程拆成清楚的教学任务。",
+        "chinese-traditional": "记录志愿者怎样把复杂流程拆成清楚的教学任务。",
+        "en": "A worked example for community workshop observation."
+      },
+      "context": {
+        "zh": "演示任务「社区工作坊观摩」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「社区工作坊观摩」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with community workshop observation."
+      },
+      "actions": [
+        {
+          "zh": "先记录社区工作坊观摩要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录社区工作坊观摩要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份社区工作坊观摩演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份社区工作坊观摩演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "数据可视化",
+          "chinese-traditional": "数据可视化",
+          "en": "Visualization"
+        }
+      ],
+      "capabilities": [
+        "visualization"
+      ],
+      "target": "learning.html#record-archive-example-09",
+      "media": [
+        {
+          "path": "static/assets/person/field-02.svg",
+          "alt": {
+            "zh": "社区工作坊观摩演示资料",
+            "chinese-traditional": "社区工作坊观摩演示资料",
+            "en": "Community workshop observation demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-10",
+      "kind": "education",
+      "pages": [
+        "learning",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2024-10",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "传感器入门练习",
+        "chinese-traditional": "传感器入门练习",
+        "en": "Getting started with sensors"
+      },
+      "period": "2024-10",
+      "role": {
+        "zh": "学习记录整理",
+        "chinese-traditional": "学习记录整理",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "对照传感器规格和实测读数，写出接线检查表。",
+        "chinese-traditional": "对照传感器规格和实测读数，写出接线检查表。",
+        "en": "A worked example for getting started with sensors."
+      },
+      "context": {
+        "zh": "演示任务「传感器入门练习」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「传感器入门练习」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with getting started with sensors."
+      },
+      "actions": [
+        {
+          "zh": "先记录传感器入门练习要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录传感器入门练习要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份传感器入门练习演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份传感器入门练习演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "项目规划",
+          "chinese-traditional": "项目规划",
+          "en": "Planning"
+        }
+      ],
+      "capabilities": [
+        "planning"
+      ],
+      "target": "learning.html#record-archive-example-10",
+      "media": [
+        {
+          "path": "static/assets/person/field-03.svg",
+          "alt": {
+            "zh": "传感器入门练习演示资料",
+            "chinese-traditional": "传感器入门练习演示资料",
+            "en": "Getting started with sensors demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-11",
+      "kind": "education",
+      "pages": [
+        "learning",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2024-11",
+      "timelineType": "progress",
+      "title": {
+        "zh": "开放数据阅读小组",
+        "chinese-traditional": "开放数据阅读小组",
+        "en": "Open data reading group"
+      },
+      "period": "2024-11",
+      "role": {
+        "zh": "学习记录整理",
+        "chinese-traditional": "学习记录整理",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "每周复盘一份公开数据，记录字段与缺失值。",
+        "chinese-traditional": "每周复盘一份公开数据，记录字段与缺失值。",
+        "en": "A worked example for open data reading group."
+      },
+      "context": {
+        "zh": "演示任务「开放数据阅读小组」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「开放数据阅读小组」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with open data reading group."
+      },
+      "actions": [
+        {
+          "zh": "先记录开放数据阅读小组要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录开放数据阅读小组要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份开放数据阅读小组演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份开放数据阅读小组演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "公共实践",
+          "chinese-traditional": "公共实践",
+          "en": "Community work"
+        }
+      ],
+      "capabilities": [
+        "community"
+      ],
+      "target": "learning.html#record-archive-example-11",
+      "media": [
+        {
+          "path": "static/assets/person/field-04.svg",
+          "alt": {
+            "zh": "开放数据阅读小组演示资料",
+            "chinese-traditional": "开放数据阅读小组演示资料",
+            "en": "Open data reading group demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-12",
+      "kind": "service",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "compact",
+      "timelineDate": "2024-12",
+      "timelineType": "progress",
+      "title": {
+        "zh": "社区花园导览",
+        "chinese-traditional": "社区花园导览",
+        "en": "Community garden introduction"
+      },
+      "period": "2024-12",
+      "role": {
+        "zh": "活动策划与记录",
+        "chinese-traditional": "活动策划与记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "把植物和观测点编成一页导览图。",
+        "chinese-traditional": "把植物和观测点编成一页导览图。",
+        "en": "A worked example for community garden introduction."
+      },
+      "context": {
+        "zh": "演示任务「社区花园导览」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「社区花园导览」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with community garden introduction."
+      },
+      "actions": [
+        {
+          "zh": "先记录社区花园导览要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录社区花园导览要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份社区花园导览演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份社区花园导览演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "原型与工程",
+          "chinese-traditional": "原型与工程",
+          "en": "Prototyping"
+        }
+      ],
+      "capabilities": [
+        "engineering"
+      ],
+      "target": "projects.html#record-archive-example-12",
+      "media": [
+        {
+          "path": "static/assets/person/field-05.svg",
+          "alt": {
+            "zh": "社区花园导览演示资料",
+            "chinese-traditional": "社区花园导览演示资料",
+            "en": "Community garden introduction demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-13",
+      "kind": "practice",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2025-01",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "实验材料整理",
+        "chinese-traditional": "实验材料整理",
+        "en": "Lab material inventory"
+      },
+      "period": "2025-01",
+      "role": {
+        "zh": "组织与交付",
+        "chinese-traditional": "组织与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "给工具、耗材和数据文件建立一致的编号。",
+        "chinese-traditional": "给工具、耗材和数据文件建立一致的编号。",
+        "en": "A worked example for lab material inventory."
+      },
+      "context": {
+        "zh": "演示任务「实验材料整理」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「实验材料整理」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with lab material inventory."
+      },
+      "actions": [
+        {
+          "zh": "先记录实验材料整理要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录实验材料整理要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份实验材料整理演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份实验材料整理演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "观察与研究",
+          "chinese-traditional": "观察与研究",
+          "en": "Research"
         }
       ],
       "capabilities": [
         "research"
       ],
-      "target": "learning.html#research",
+      "target": "projects.html#record-archive-example-13",
       "media": [
         {
-          "path": "static/assets/平面设计/project-board.svg",
+          "path": "static/assets/person/field-06.svg",
           "alt": {
-            "zh": "演示观测图",
-            "chinese-traditional": "演示觀測圖",
-            "en": "Sample chart"
+            "zh": "实验材料整理演示资料",
+            "chinese-traditional": "实验材料整理演示资料",
+            "en": "Lab material inventory demonstration"
           },
           "stream": "show",
           "featured": true
         }
+      ]
+    },
+    {
+      "id": "archive-example-14",
+      "kind": "practice",
+      "pages": [
+        "projects",
+        "capabilities"
       ],
-      "relatedPost": "2026-10-12-field-note.md"
+      "size": "standard",
+      "timelineDate": "2025-02",
+      "timelineType": "progress",
+      "title": {
+        "zh": "观测日志交接",
+        "chinese-traditional": "观测日志交接",
+        "en": "Field log handoff"
+      },
+      "period": "2025-02",
+      "role": {
+        "zh": "组织与交付",
+        "chinese-traditional": "组织与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "和下一组核对可复查、可重复的记录方式。",
+        "chinese-traditional": "和下一组核对可复查、可重复的记录方式。",
+        "en": "A worked example for field log handoff."
+      },
+      "context": {
+        "zh": "演示任务「观测日志交接」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「观测日志交接」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with field log handoff."
+      },
+      "actions": [
+        {
+          "zh": "先记录观测日志交接要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录观测日志交接要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份观测日志交接演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份观测日志交接演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "团队协作",
+          "chinese-traditional": "团队协作",
+          "en": "Collaboration"
+        }
+      ],
+      "capabilities": [
+        "collaboration"
+      ],
+      "target": "projects.html#record-archive-example-14",
+      "media": [
+        {
+          "path": "static/assets/person/field-07.svg",
+          "alt": {
+            "zh": "观测日志交接演示资料",
+            "chinese-traditional": "观测日志交接演示资料",
+            "en": "Field log handoff demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-15",
+      "kind": "practice",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2025-03",
+      "timelineType": "progress",
+      "title": {
+        "zh": "小型展览搭建",
+        "chinese-traditional": "小型展览搭建",
+        "en": "Workshop pop-up exhibition"
+      },
+      "period": "2025-03",
+      "role": {
+        "zh": "组织与交付",
+        "chinese-traditional": "组织与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "从动线、展签与安装清单三方面准备观测展。",
+        "chinese-traditional": "从动线、展签与安装清单三方面准备观测展。",
+        "en": "A worked example for workshop pop-up exhibition."
+      },
+      "context": {
+        "zh": "演示任务「小型展览搭建」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「小型展览搭建」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with workshop pop-up exhibition."
+      },
+      "actions": [
+        {
+          "zh": "先记录小型展览搭建要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录小型展览搭建要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份小型展览搭建演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份小型展览搭建演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "数据分析",
+          "chinese-traditional": "数据分析",
+          "en": "Data analysis"
+        }
+      ],
+      "capabilities": [
+        "analysis"
+      ],
+      "target": "projects.html#record-archive-example-15",
+      "media": [
+        {
+          "path": "static/assets/平面设计/field-01.svg",
+          "alt": {
+            "zh": "小型展览搭建演示资料",
+            "chinese-traditional": "小型展览搭建演示资料",
+            "en": "Workshop pop-up exhibition demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-16",
+      "kind": "service",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2025-04",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "河岸步道观察",
+        "chinese-traditional": "河岸步道观察",
+        "en": "Riverside path observation"
+      },
+      "period": "2025-04",
+      "role": {
+        "zh": "活动策划与记录",
+        "chinese-traditional": "活动策划与记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "以固定路线与时点收集可对比的记录。",
+        "chinese-traditional": "以固定路线与时点收集可对比的记录。",
+        "en": "A worked example for riverside path observation."
+      },
+      "context": {
+        "zh": "演示任务「河岸步道观察」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「河岸步道观察」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with riverside path observation."
+      },
+      "actions": [
+        {
+          "zh": "先记录河岸步道观察要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录河岸步道观察要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份河岸步道观察演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份河岸步道观察演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "信息设计",
+          "chinese-traditional": "信息设计",
+          "en": "Information design"
+        }
+      ],
+      "capabilities": [
+        "design"
+      ],
+      "target": "projects.html#record-archive-example-16",
+      "media": [
+        {
+          "path": "static/assets/平面设计/field-02.svg",
+          "alt": {
+            "zh": "河岸步道观察演示资料",
+            "chinese-traditional": "河岸步道观察演示资料",
+            "en": "Riverside path observation demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-17",
+      "kind": "service",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2025-05",
+      "timelineType": "progress",
+      "title": {
+        "zh": "旧物修理工作坊",
+        "chinese-traditional": "旧物修理工作坊",
+        "en": "Repair workshop"
+      },
+      "period": "2025-05",
+      "role": {
+        "zh": "活动策划与记录",
+        "chinese-traditional": "活动策划与记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "把定位问题、备件检查和修复记录做成指引。",
+        "chinese-traditional": "把定位问题、备件检查和修复记录做成指引。",
+        "en": "A worked example for repair workshop."
+      },
+      "context": {
+        "zh": "演示任务「旧物修理工作坊」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「旧物修理工作坊」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with repair workshop."
+      },
+      "actions": [
+        {
+          "zh": "先记录旧物修理工作坊要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录旧物修理工作坊要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份旧物修理工作坊演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份旧物修理工作坊演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "记录与写作",
+          "chinese-traditional": "记录与写作",
+          "en": "Documentation"
+        }
+      ],
+      "capabilities": [
+        "documentation"
+      ],
+      "target": "projects.html#record-archive-example-17",
+      "media": [
+        {
+          "path": "static/assets/平面设计/field-03.svg",
+          "alt": {
+            "zh": "旧物修理工作坊演示资料",
+            "chinese-traditional": "旧物修理工作坊演示资料",
+            "en": "Repair workshop demonstration"
+          },
+          "stream": "show",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-18",
+      "kind": "service",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2025-06",
+      "timelineType": "progress",
+      "title": {
+        "zh": "周末社区导览",
+        "chinese-traditional": "周末社区导览",
+        "en": "Weekend community walk"
+      },
+      "period": "2025-06",
+      "role": {
+        "zh": "活动策划与记录",
+        "chinese-traditional": "活动策划与记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "设计一条以公共植物、图书角和工作坊为节点的路线。",
+        "chinese-traditional": "设计一条以公共植物、图书角和工作坊为节点的路线。",
+        "en": "A worked example for weekend community walk."
+      },
+      "context": {
+        "zh": "演示任务「周末社区导览」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「周末社区导览」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with weekend community walk."
+      },
+      "actions": [
+        {
+          "zh": "先记录周末社区导览要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录周末社区导览要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份周末社区导览演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份周末社区导览演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "工程交付",
+          "chinese-traditional": "工程交付",
+          "en": "Delivery"
+        }
+      ],
+      "capabilities": [
+        "delivery"
+      ],
+      "target": "projects.html#record-archive-example-18",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-01.svg",
+          "alt": {
+            "zh": "周末社区导览演示资料",
+            "chinese-traditional": "周末社区导览演示资料",
+            "en": "Weekend community walk demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-19",
+      "kind": "service",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2025-07",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "公共阅读角维护",
+        "chinese-traditional": "公共阅读角维护",
+        "en": "Reading corner upkeep"
+      },
+      "period": "2025-07",
+      "role": {
+        "zh": "活动策划与记录",
+        "chinese-traditional": "活动策划与记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "更新书架目录，整理借放流程与提示标识。",
+        "chinese-traditional": "更新书架目录，整理借放流程与提示标识。",
+        "en": "A worked example for reading corner upkeep."
+      },
+      "context": {
+        "zh": "演示任务「公共阅读角维护」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「公共阅读角维护」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with reading corner upkeep."
+      },
+      "actions": [
+        {
+          "zh": "先记录公共阅读角维护要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录公共阅读角维护要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份公共阅读角维护演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份公共阅读角维护演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "验证与测试",
+          "chinese-traditional": "验证与测试",
+          "en": "Testing"
+        }
+      ],
+      "capabilities": [
+        "testing"
+      ],
+      "target": "projects.html#record-archive-example-19",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-02.svg",
+          "alt": {
+            "zh": "公共阅读角维护演示资料",
+            "chinese-traditional": "公共阅读角维护演示资料",
+            "en": "Reading corner upkeep demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-20",
+      "kind": "service",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2025-08",
+      "timelineType": "progress",
+      "title": {
+        "zh": "社区天气记录板",
+        "chinese-traditional": "社区天气记录板",
+        "en": "Community weather board"
+      },
+      "period": "2025-08",
+      "role": {
+        "zh": "活动策划与记录",
+        "chinese-traditional": "活动策划与记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "用清楚的图例展示每日记录和缺测情况。",
+        "chinese-traditional": "用清楚的图例展示每日记录和缺测情况。",
+        "en": "A worked example for community weather board."
+      },
+      "context": {
+        "zh": "演示任务「社区天气记录板」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「社区天气记录板」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with community weather board."
+      },
+      "actions": [
+        {
+          "zh": "先记录社区天气记录板要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录社区天气记录板要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份社区天气记录板演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份社区天气记录板演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "数据可视化",
+          "chinese-traditional": "数据可视化",
+          "en": "Visualization"
+        }
+      ],
+      "capabilities": [
+        "visualization"
+      ],
+      "target": "projects.html#record-archive-example-20",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-03.svg",
+          "alt": {
+            "zh": "社区天气记录板演示资料",
+            "chinese-traditional": "社区天气记录板演示资料",
+            "en": "Community weather board demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-21",
+      "kind": "honor",
+      "pages": [
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2025-09",
+      "timelineType": "progress",
+      "title": {
+        "zh": "观测设计练习展",
+        "chinese-traditional": "观测设计练习展",
+        "en": "Observation design showcase"
+      },
+      "period": "2025-09",
+      "role": {
+        "zh": "策展与成果记录",
+        "chinese-traditional": "策展与成果记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "展示从草图、原型到现场使用的过程。",
+        "chinese-traditional": "展示从草图、原型到现场使用的过程。",
+        "en": "A worked example for observation design showcase."
+      },
+      "context": {
+        "zh": "演示任务「观测设计练习展」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「观测设计练习展」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with observation design showcase."
+      },
+      "actions": [
+        {
+          "zh": "先记录观测设计练习展要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录观测设计练习展要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份观测设计练习展演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份观测设计练习展演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "项目规划",
+          "chinese-traditional": "项目规划",
+          "en": "Planning"
+        }
+      ],
+      "capabilities": [
+        "planning"
+      ],
+      "target": "capabilities.html#record-archive-example-21",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-04.svg",
+          "alt": {
+            "zh": "观测设计练习展演示资料",
+            "chinese-traditional": "观测设计练习展演示资料",
+            "en": "Observation design showcase demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-22",
+      "kind": "honor",
+      "pages": [
+        "capabilities"
+      ],
+      "size": "compact",
+      "timelineDate": "2025-10",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "信息图交流练习",
+        "chinese-traditional": "信息图交流练习",
+        "en": "Infographic critique"
+      },
+      "period": "2025-10",
+      "role": {
+        "zh": "策展与成果记录",
+        "chinese-traditional": "策展与成果记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "收集读图时间与误读点，改写容易歧义的标题和标签。",
+        "chinese-traditional": "收集读图时间与误读点，改写容易歧义的标题和标签。",
+        "en": "A worked example for infographic critique."
+      },
+      "context": {
+        "zh": "演示任务「信息图交流练习」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「信息图交流练习」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with infographic critique."
+      },
+      "actions": [
+        {
+          "zh": "先记录信息图交流练习要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录信息图交流练习要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份信息图交流练习演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份信息图交流练习演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "公共实践",
+          "chinese-traditional": "公共实践",
+          "en": "Community work"
+        }
+      ],
+      "capabilities": [
+        "community"
+      ],
+      "target": "capabilities.html#record-archive-example-22",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-05.svg",
+          "alt": {
+            "zh": "信息图交流练习演示资料",
+            "chinese-traditional": "信息图交流练习演示资料",
+            "en": "Infographic critique demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-23",
+      "kind": "honor",
+      "pages": [
+        "capabilities"
+      ],
+      "size": "compact",
+      "timelineDate": "2025-11",
+      "timelineType": "progress",
+      "title": {
+        "zh": "跨组展示复盘",
+        "chinese-traditional": "跨组展示复盘",
+        "en": "Cross-team exhibition review"
+      },
+      "period": "2025-11",
+      "role": {
+        "zh": "策展与成果记录",
+        "chinese-traditional": "策展与成果记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "依据反馈调整图片顺序、文字长度和展示高度。",
+        "chinese-traditional": "依据反馈调整图片顺序、文字长度和展示高度。",
+        "en": "A worked example for cross-team exhibition review."
+      },
+      "context": {
+        "zh": "演示任务「跨组展示复盘」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「跨组展示复盘」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with cross-team exhibition review."
+      },
+      "actions": [
+        {
+          "zh": "先记录跨组展示复盘要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录跨组展示复盘要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份跨组展示复盘演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份跨组展示复盘演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "原型与工程",
+          "chinese-traditional": "原型与工程",
+          "en": "Prototyping"
+        }
+      ],
+      "capabilities": [
+        "engineering"
+      ],
+      "target": "capabilities.html#record-archive-example-23",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-06.svg",
+          "alt": {
+            "zh": "跨组展示复盘演示资料",
+            "chinese-traditional": "跨组展示复盘演示资料",
+            "en": "Cross-team exhibition review demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-24",
+      "kind": "honor",
+      "pages": [
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2025-12",
+      "timelineType": "progress",
+      "title": {
+        "zh": "学习方法分享会",
+        "chinese-traditional": "学习方法分享会",
+        "en": "Learning methods meetup"
+      },
+      "period": "2025-12",
+      "role": {
+        "zh": "策展与成果记录",
+        "chinese-traditional": "策展与成果记录",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "用一页案例说明怎样保存可以重用的笔记。",
+        "chinese-traditional": "用一页案例说明怎样保存可以重用的笔记。",
+        "en": "A worked example for learning methods meetup."
+      },
+      "context": {
+        "zh": "演示任务「学习方法分享会」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「学习方法分享会」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with learning methods meetup."
+      },
+      "actions": [
+        {
+          "zh": "先记录学习方法分享会要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录学习方法分享会要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份学习方法分享会演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份学习方法分享会演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "观察与研究",
+          "chinese-traditional": "观察与研究",
+          "en": "Research"
+        }
+      ],
+      "capabilities": [
+        "research"
+      ],
+      "target": "capabilities.html#record-archive-example-24",
+      "media": [
+        {
+          "path": "static/assets/evidence/achievements/field-07.svg",
+          "alt": {
+            "zh": "学习方法分享会演示资料",
+            "chinese-traditional": "学习方法分享会演示资料",
+            "en": "Learning methods meetup demonstration"
+          },
+          "stream": "achievement",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "archive-example-25",
+      "kind": "credential",
+      "pages": [
+        "capabilities"
+      ],
+      "size": "standard",
+      "timelineDate": "2026-01",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "实验记录规范练习",
+        "chinese-traditional": "实验记录规范练习",
+        "en": "Experiment logging practice"
+      },
+      "period": "2026-01",
+      "role": {
+        "zh": "记录规范练习",
+        "chinese-traditional": "记录规范练习",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "按清单完成样品编号、原始数据与图表的相互校验。",
+        "chinese-traditional": "按清单完成样品编号、原始数据与图表的相互校验。",
+        "en": "A worked example for experiment logging practice."
+      },
+      "context": {
+        "zh": "演示任务「实验记录规范练习」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「实验记录规范练习」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with experiment logging practice."
+      },
+      "actions": [
+        {
+          "zh": "先记录实验记录规范练习要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录实验记录规范练习要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份实验记录规范练习演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份实验记录规范练习演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "团队协作",
+          "chinese-traditional": "团队协作",
+          "en": "Collaboration"
+        }
+      ],
+      "capabilities": [
+        "collaboration"
+      ],
+      "target": "capabilities.html#record-archive-example-25",
+      "media": []
+    },
+    {
+      "id": "archive-example-26",
+      "kind": "software",
+      "pages": [
+        "projects"
+      ],
+      "size": "standard",
+      "timelineDate": "2026-02",
+      "timelineType": "progress",
+      "title": {
+        "zh": "野外笔记工具",
+        "chinese-traditional": "野外笔记工具",
+        "en": "Field notes kit"
+      },
+      "period": "2026-02",
+      "role": {
+        "zh": "工具设计与交付",
+        "chinese-traditional": "工具设计与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "定义字段、自动汇总日志，并导出通用表格。",
+        "chinese-traditional": "定义字段、自动汇总日志，并导出通用表格。",
+        "en": "A worked example for field notes kit."
+      },
+      "context": {
+        "zh": "演示任务「野外笔记工具」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「野外笔记工具」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with field notes kit."
+      },
+      "actions": [
+        {
+          "zh": "先记录野外笔记工具要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录野外笔记工具要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份野外笔记工具演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份野外笔记工具演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "数据分析",
+          "chinese-traditional": "数据分析",
+          "en": "Data analysis"
+        }
+      ],
+      "capabilities": [
+        "analysis"
+      ],
+      "target": "projects.html#record-archive-example-26",
+      "media": []
+    },
+    {
+      "id": "archive-example-27",
+      "kind": "software",
+      "pages": [
+        "projects"
+      ],
+      "size": "standard",
+      "timelineDate": "2026-03",
+      "timelineType": "progress",
+      "title": {
+        "zh": "雨水数据图谱",
+        "chinese-traditional": "雨水数据图谱",
+        "en": "Rainwater visual atlas"
+      },
+      "period": "2026-03",
+      "role": {
+        "zh": "工具设计与交付",
+        "chinese-traditional": "工具设计与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "从同一数据源输出时间图、对照表和摘要。",
+        "chinese-traditional": "从同一数据源输出时间图、对照表和摘要。",
+        "en": "A worked example for rainwater visual atlas."
+      },
+      "context": {
+        "zh": "演示任务「雨水数据图谱」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「雨水数据图谱」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with rainwater visual atlas."
+      },
+      "actions": [
+        {
+          "zh": "先记录雨水数据图谱要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录雨水数据图谱要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份雨水数据图谱演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份雨水数据图谱演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "信息设计",
+          "chinese-traditional": "信息设计",
+          "en": "Information design"
+        }
+      ],
+      "capabilities": [
+        "design"
+      ],
+      "target": "projects.html#record-archive-example-27",
+      "media": []
+    },
+    {
+      "id": "archive-example-28",
+      "kind": "software",
+      "pages": [
+        "projects"
+      ],
+      "size": "standard",
+      "timelineDate": "2026-04",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "工作坊物料清单",
+        "chinese-traditional": "工作坊物料清单",
+        "en": "Workshop inventory"
+      },
+      "period": "2026-04",
+      "role": {
+        "zh": "工具设计与交付",
+        "chinese-traditional": "工具设计与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "为共享工具提供搜索、分类和领用演示。",
+        "chinese-traditional": "为共享工具提供搜索、分类和领用演示。",
+        "en": "A worked example for workshop inventory."
+      },
+      "context": {
+        "zh": "演示任务「工作坊物料清单」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「工作坊物料清单」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with workshop inventory."
+      },
+      "actions": [
+        {
+          "zh": "先记录工作坊物料清单要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录工作坊物料清单要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份工作坊物料清单演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份工作坊物料清单演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "记录与写作",
+          "chinese-traditional": "记录与写作",
+          "en": "Documentation"
+        }
+      ],
+      "capabilities": [
+        "documentation"
+      ],
+      "target": "projects.html#record-archive-example-28",
+      "media": []
+    },
+    {
+      "id": "archive-example-29",
+      "kind": "software",
+      "pages": [
+        "projects"
+      ],
+      "size": "compact",
+      "timelineDate": "2026-05",
+      "timelineType": "progress",
+      "title": {
+        "zh": "项目档案生成器",
+        "chinese-traditional": "项目档案生成器",
+        "en": "Project archive generator"
+      },
+      "period": "2026-05",
+      "role": {
+        "zh": "工具设计与交付",
+        "chinese-traditional": "工具设计与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "让 Markdown 内容自动生成项目卡片和目录。",
+        "chinese-traditional": "让 Markdown 内容自动生成项目卡片和目录。",
+        "en": "A worked example for project archive generator."
+      },
+      "context": {
+        "zh": "演示任务「项目档案生成器」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「项目档案生成器」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with project archive generator."
+      },
+      "actions": [
+        {
+          "zh": "先记录项目档案生成器要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录项目档案生成器要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份项目档案生成器演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份项目档案生成器演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "工程交付",
+          "chinese-traditional": "工程交付",
+          "en": "Delivery"
+        }
+      ],
+      "capabilities": [
+        "delivery"
+      ],
+      "target": "projects.html#record-archive-example-29",
+      "media": []
+    },
+    {
+      "id": "archive-example-30",
+      "kind": "software",
+      "pages": [
+        "projects"
+      ],
+      "size": "standard",
+      "timelineDate": "2026-06",
+      "timelineType": "progress",
+      "title": {
+        "zh": "社区导览地图",
+        "chinese-traditional": "社区导览地图",
+        "en": "Community walk map"
+      },
+      "period": "2026-06",
+      "role": {
+        "zh": "工具设计与交付",
+        "chinese-traditional": "工具设计与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "将路线、观察点和自制图示组织在静态页面。",
+        "chinese-traditional": "将路线、观察点和自制图示组织在静态页面。",
+        "en": "A worked example for community walk map."
+      },
+      "context": {
+        "zh": "演示任务「社区导览地图」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「社区导览地图」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with community walk map."
+      },
+      "actions": [
+        {
+          "zh": "先记录社区导览地图要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录社区导览地图要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份社区导览地图演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份社区导览地图演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "验证与测试",
+          "chinese-traditional": "验证与测试",
+          "en": "Testing"
+        }
+      ],
+      "capabilities": [
+        "testing"
+      ],
+      "target": "projects.html#record-archive-example-30",
+      "media": []
+    },
+    {
+      "id": "archive-example-31",
+      "kind": "research",
+      "pages": [
+        "projects",
+        "learning",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2026-07",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "场地采样方法复盘",
+        "chinese-traditional": "场地采样方法复盘",
+        "en": "Field sampling review"
+      },
+      "period": "2026-07",
+      "role": {
+        "zh": "观测记录与分析",
+        "chinese-traditional": "观测记录与分析",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "并列呈现重复读数、异常记录和解释边界。",
+        "chinese-traditional": "并列呈现重复读数、异常记录和解释边界。",
+        "en": "A worked example for field sampling review."
+      },
+      "context": {
+        "zh": "演示任务「场地采样方法复盘」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「场地采样方法复盘」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with field sampling review."
+      },
+      "actions": [
+        {
+          "zh": "先记录场地采样方法复盘要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录场地采样方法复盘要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份场地采样方法复盘演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份场地采样方法复盘演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "数据可视化",
+          "chinese-traditional": "数据可视化",
+          "en": "Visualization"
+        }
+      ],
+      "capabilities": [
+        "visualization"
+      ],
+      "target": "projects.html#record-archive-example-31",
+      "media": []
+    },
+    {
+      "id": "archive-example-32",
+      "kind": "credential",
+      "pages": [
+        "capabilities"
+      ],
+      "size": "compact",
+      "timelineDate": "2026-08",
+      "timelineType": "progress",
+      "title": {
+        "zh": "数据整理训练",
+        "chinese-traditional": "数据整理训练",
+        "en": "Data cleaning exercise"
+      },
+      "period": "2026-08",
+      "role": {
+        "zh": "记录规范练习",
+        "chinese-traditional": "记录规范练习",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "验证缺失值、重复行和单位归一化处理。",
+        "chinese-traditional": "验证缺失值、重复行和单位归一化处理。",
+        "en": "A worked example for data cleaning exercise."
+      },
+      "context": {
+        "zh": "演示任务「数据整理训练」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「数据整理训练」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with data cleaning exercise."
+      },
+      "actions": [
+        {
+          "zh": "先记录数据整理训练要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录数据整理训练要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份数据整理训练演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份数据整理训练演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "项目规划",
+          "chinese-traditional": "项目规划",
+          "en": "Planning"
+        }
+      ],
+      "capabilities": [
+        "planning"
+      ],
+      "target": "capabilities.html#record-archive-example-32",
+      "media": []
+    },
+    {
+      "id": "archive-example-33",
+      "kind": "practice",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2026-09",
+      "timelineType": "progress",
+      "title": {
+        "zh": "观察记录工具交付",
+        "chinese-traditional": "观察记录工具交付",
+        "en": "Observation toolkit delivery"
+      },
+      "period": "2026-09",
+      "role": {
+        "zh": "组织与交付",
+        "chinese-traditional": "组织与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "用演示数据验收、归档并整理使用说明。",
+        "chinese-traditional": "用演示数据验收、归档并整理使用说明。",
+        "en": "A worked example for observation toolkit delivery."
+      },
+      "context": {
+        "zh": "演示任务「观察记录工具交付」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「观察记录工具交付」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with observation toolkit delivery."
+      },
+      "actions": [
+        {
+          "zh": "先记录观察记录工具交付要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录观察记录工具交付要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "保留第一版和修订版，对比改变之后的结果。",
+          "chinese-traditional": "保留第一版和修订版，对比改变之后的结果。",
+          "en": "Keep two versions and compare the outcome."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份观察记录工具交付演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份观察记录工具交付演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "公共实践",
+          "chinese-traditional": "公共实践",
+          "en": "Community work"
+        }
+      ],
+      "capabilities": [
+        "community"
+      ],
+      "target": "projects.html#record-archive-example-33",
+      "media": []
+    },
+    {
+      "id": "archive-example-34",
+      "kind": "software",
+      "pages": [
+        "projects",
+        "capabilities"
+      ],
+      "size": "extended",
+      "timelineDate": "2026-10",
+      "timelineType": "milestone",
+      "title": {
+        "zh": "离线项目观察册",
+        "chinese-traditional": "离线项目观察册",
+        "en": "Offline observation booklet"
+      },
+      "period": "2026-10",
+      "role": {
+        "zh": "工具设计与交付",
+        "chinese-traditional": "工具设计与交付",
+        "en": "Project contributor"
+      },
+      "summary": {
+        "zh": "打包可独立浏览的项目页面和说明。",
+        "chinese-traditional": "打包可独立浏览的项目页面和说明。",
+        "en": "A worked example for offline observation booklet."
+      },
+      "context": {
+        "zh": "演示任务「离线项目观察册」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "chinese-traditional": "演示任务「离线项目观察册」来自虚构的社区观察计划，重点是把问题、取样过程和可核对的产出放在一起。",
+        "en": "This scenario illustrates how to keep evidence and decisions with offline observation booklet."
+      },
+      "actions": [
+        {
+          "zh": "先记录离线项目观察册要解决的问题，在一页检查表上注明假设与限制。",
+          "chinese-traditional": "先记录离线项目观察册要解决的问题，在一页检查表上注明假设与限制。",
+          "en": "Record the question, constraints and assumptions."
+        },
+        {
+          "zh": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "chinese-traditional": "邀请一位同伴按说明复查记录，补齐漏项。",
+          "en": "Ask another participant to review the record."
+        }
+      ],
+      "outcomes": [
+        {
+          "zh": "形成一份离线项目观察册演示档案，可用来演练归档、复盘与交接。",
+          "chinese-traditional": "形成一份离线项目观察册演示档案，可用来演练归档、复盘与交接。",
+          "en": "Produce an example archive for review and handoff."
+        }
+      ],
+      "tags": [
+        {
+          "zh": "原型与工程",
+          "chinese-traditional": "原型与工程",
+          "en": "Prototyping"
+        }
+      ],
+      "capabilities": [
+        "engineering"
+      ],
+      "target": "projects.html#record-archive-example-34",
+      "media": []
     }
   ],
   "generatedBy": "content/records.yml"
